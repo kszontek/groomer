@@ -41,3 +41,6 @@ Wymagania: Windows 10/11 64-bit, karta graficzna z obsługą Vulkan, ok. 2 GB mi
 
 ## Licencje składników
 Silnik Godot (MIT). Czcionki Montserrat i Roboto (SIL OFL 1.1). Baza postaci i ubrań: MakeHuman (CC0). Tekstury i część przedmiotów: Poly Haven (CC0). Pełne teksty są w folderze `licencje` w paczce z grą.
+
+## Kod
+Projekt gry jest w folderze `kod`. Instrukcja: [JAK_KONTYNUOWAC.md](JAK_KONTYNUOWAC.md).

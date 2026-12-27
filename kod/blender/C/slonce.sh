@@ -1,0 +1,3 @@
+# kadry.sh plik.png WxH "args" "args"... -> zdjecia rownolegle, sklejone obok siebie (WX=kolumny)
+source /d/gra/groomer_prace/C/narz/env.sh; rm -f $KAT/pod/_s*.png; O=$1; W=${2%x*}; H=${2#*x}; shift 2; i=0; for u in "$@"; do u="${u//@/ }"; (nice -n 10 bash -c "source $KAT/narz/env.sh; gra proba=ProbaMebli czekaj=1 w=$W h=$H klatki=${KL:-40} foto=$KAT/pod/_s$i.png $u" > $KAT/pod/_s$i.log 2>&1) & i=$((i+1)); [ $((i%${RN:-5})) = 0 ] && wait; done; wait; for j in $(seq 0 $((i-1))); do grep -hE "ERROR|error|FPS|Exception|   at|Krok|wczyt|brak" $KAT/pod/_s$j.log | grep -v "ZRZUT" | head -${LG:-4}; done
+python $KAT/blender/sklej.py $KAT/pod/$O $i ${WX:-$i} $KAT/pod/_s

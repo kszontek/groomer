@@ -1,0 +1,2 @@
+# gl3.sh plik ids... : przod, 3/4, profil w swietle salonu (kamera 0.9 m)
+O=$1; shift; A=(); for i in "$@"; do case $i in k7) z=1.70;; k8) z=1.66;; k4) z=1.50;; k5|a2|k2) z=1.53;; k3|a1) z=1.62;; *) z=1.57;; esac; for k in ".98,$z,0" ".72,$z,.66" "0,$z,.98"; do A+=("ids=$i salon=stol_ja kam=$k cel=0,$z,0 fov=${FV:-26} $EX"); done; done; WX=${WX:-3} RN=3 LG=${LG:-3} bash /d/gra/groomer_prace/C/blender/kadry.sh $O ${ROZ:-640x640} "${A[@]}"

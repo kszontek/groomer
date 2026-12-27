@@ -1,0 +1,11 @@
+p='D:/gra/groomer_prace/C/proby/C/ProbaLudzie.cs'; s=open(p,encoding='utf-8').read()
+def z(a,b):
+    global s; assert s.count(a)==1,(s.count(a),a[:60]); s=s.replace(a,b)
+z("public override async void _Ready(){","ISalon salon; Transform3D miejsce=Transform3D.Identity;\n	public override async void _Ready(){ bool sl=Foto.Arg(\"salon\")!=null; if(sl){ salon=await Fabryka.Salon(this); salon.Godzina=F(Foto.Arg(\"godz\",\"10\")); miejsce=salon.Punkt(Foto.Arg(\"salon\")); GD.Print(\"miejsce \",miejsce.Origin); } if(!sl){")
+z("k=new Camera3D{Fov","}\n		k=new Camera3D{Fov"); z('LightColor=new Color(.85f,.92f,1)}); }','LightColor=new Color(.85f,.92f,1)}); }')
+z('k.LookAtFromPosition(V(Foto.Arg("kam","4,1.3,0")),V(Foto.Arg("cel","0,.95,0")));','k.LookAtFromPosition(miejsce*V(Foto.Arg("kam","4,1.3,0")),miejsce*V(Foto.Arg("cel","0,.95,0")));')
+z('L[i].Poz=new Vector3(0,0,(i-(L.Count-1)/2f)*ro); L[i].Obr=F(Foto.Arg("obr","0"));','L[i].Poz=miejsce*new Vector3(0,0,(i-(L.Count-1)/2f)*ro); L[i].Obr=F(Foto.Arg("obr","0"))+K.Kat(miejsce.Basis.X);')
+s=s.replace("l.Reka(Strona.Prawa,Ch(","l.Reka(Strona.Prawa,Mc(").replace("l.Reka(Strona.Lewa,Ch(","l.Reka(Strona.Lewa,Mc(").replace("var ch=Ch(","var ch=Mc(")
+z("static Transform3D Ch(","Transform3D Mc(Vector3 p,Vector3 x,Vector3 y){ var r=miejsce.Basis; var p0=L[0].Poz; return Ch(p0+r*(p-p0),r*x,r*y); }\n	static Transform3D Ch(")
+z("l.Patrz=P+new Vector3(.6f,1.02f,0)","l.Patrz=P+miejsce.Basis*new Vector3(.6f,1.02f,0)")
+open(p,'w',encoding='utf-8').write(s)

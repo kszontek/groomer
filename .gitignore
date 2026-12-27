@@ -1,0 +1,6 @@
+.godot/
+pod/
+bin/
+obj/
+__pycache__/
+*.blend1

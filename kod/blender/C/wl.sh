@@ -1,0 +1,2 @@
+# wl.sh "argumenty wl_gen" ... : generuj wlosy (niski priorytet), log pod/wl_<id>.log
+cd /d/gra/groomer_prace/C/blender; n=0; for u in "$@"; do set -- $u; nice -n 10 /d/blender.exe -b --factory-startup -P wl_gen.py -- $u > pod/wlg_$1.log 2>&1 & n=$((n+1)); [ $((n%${RN:-4})) = 0 ] && wait; done; wait; grep -hE "Error|line [0-9]|ZESTAWY|ZAPIS_W|KONIEC|wezly" pod/wlg_*.log | cut -c1-220 | tail -${LG:-30}

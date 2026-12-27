@@ -1,0 +1,11 @@
+exec(open('D:/gra/groomer_prace/C/blender/latki.py',encoding='utf-8').read().split('# ---- baza')[0])
+zm('ludzie_wlosy.py',("luz=1.25 if st=='kok' else .9","luz=.72 if st=='kok' else .55"),("+.0030*luz*d2[c2[ci]])","+.0022*luz*d2[c2[ci]])"),("*gl(0,.22,t[...,0])*(1-.45*","*gl(-.02,.42,t[...,0])*(1-.45*"),
+("np.zeros((n,K)),np.stack([rng.random(n),cr[ci,3],cr[ci,4]*.6+rng.random(n)*.4,rng.random(n)],1),.00074)","np.zeros((n,K)),np.stack([1-.8*rng.random(n)*gl(0,8,u),cr[ci,3],cr[ci,4]*.6+rng.random(n)*.4,rng.random(n)],1),.00074)"))
+s=open(D+'ludzie_wlosy.py',encoding='utf-8').read(); s=s.replace("p[:,0]=q; add(p,np.zeros((n,K)),np.stack([1-.8","p[:,0]=q; add2(p,np.zeros((n,K)),np.stack([1-.8"); open(D+'ludzie_wlosy.py','w',encoding='utf-8').write(s)
+zm('ludzie.py',(".42*gl(.0042,.0008,db_)",".26*gl(.0026,.0002,db_)"))
+zm('wloski.py',("(.000075 if not M_ else .00006)*(1-t**1.5*.80)","(.000105 if not M_ else .000065)*(1-t**1.5*.75)"))
+zm('obsada_groomer.py',("asym=.6,plec=0,wiek=.44","asym=.6,brwi_gest=.72,plec=0,wiek=.485"),("brwi='eyebrow008',blisko=1","brwi='eyebrow004',blisko=1"),("dict(ziarno=61,","dict(ziarno=61,brwi_gest=.8,"))
+R='D:/gra/groomer_prace/C/'; s=open(R+'src/Ludzie/CzDane.cs',encoding='utf-8').read()
+for a,b in(('W*(Ciemna?.9f:1.25f)','W*(Ciemna?.9f:.95f)'),('new Vector3(.020f,.014f,.011f)+W*.15f); P("krycie",.95f)','new Vector3(.012f,.009f,.008f)+W*.06f); P("krycie",1f)'),('"meszek" or "pasmo"','"meszek" or "pasmo" or "broda"'),('w.Typ=="linia"?0f:1f','w.Typ is "linia"?0f:1f'),('new Color(1,.985f,.965f)','new Color(.955f,.925f,.90f)')): assert s.count(a)==1,a; s=s.replace(a,b)
+open(R+'src/Ludzie/CzDane.cs','w',encoding='utf-8').write(s)
+s=open(R+'shadery/ludzie/wlosy_wsp.gdshaderinc',encoding='utf-8').read(); a='44.0) * 0.020 * PI'; assert a in s; open(R+'shadery/ludzie/wlosy_wsp.gdshaderinc','w',encoding='utf-8').write(s.replace(a,'44.0) * 0.012 * PI'))

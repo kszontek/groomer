@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bmnucfnf4f5uk"
+path="res://.godot/imported/futro.glsl-196bbe50606651de486bbe3380438a01.res"
+
+[deps]
+
+source_file="res://shadery/zwierz/futro.glsl"
+dest_files=["res://.godot/imported/futro.glsl-196bbe50606651de486bbe3380438a01.res"]
+
+[params]
+

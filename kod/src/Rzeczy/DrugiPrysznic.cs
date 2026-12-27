@@ -1,0 +1,63 @@
+// Dokupiona wanna: wlasna sluchawka z wezem, dwa weze z zaworow na scianie i odplyw do kratki. Dopoki czlowiek ich nie podlaczy, woda nie leci
+using Godot; using System; using System.Collections; using System.Collections.Generic; using System.Linq; using System.Reflection;
+namespace Groomer;
+public sealed class Przylacze{
+	public readonly IMebel M; readonly MebelA A; readonly Rzeczy Rz; public readonly Rzecz Sl; readonly Lina waz; readonly Woda wo; public Woda Wo=>wo; public readonly bool[] Got=new bool[3]; readonly Lina[] we=new Lina[3]; Transform3D mT; float[] dl=new float[3];
+	/// Kto i co trzyma: koniec weza j jest wtedy w dloni
+	public int Trzyma=-1; public Func<(Vector3 p,Vector3 k)> Dlon_; readonly Vector3?[] spada=new Vector3?[3]; readonly float[] vS=new float[3];
+	static readonly Vector3[] ZAW={new(-4.700f,1.072f,-1.632f),new(-4.550f,1.072f,-1.632f)}; public const float Zasieg=3.3f;
+	Transform3D Uk=>A.Punkt("prysznic")*new Transform3D(Basis.Identity,new(.258f,-1.335f,-.3f)); public bool Podlaczona=>Got[0]&&Got[1]&&Got[2]; public int Ile=>Got.Count(q=>q);
+	public Przylacze(Rzeczy r,IMebel m,Rzecz s){ Rz=r; M=m; A=(MebelA)m; Sl=s; waz=new Lina(r.Wezel,r.Kol,1.75f,.0072f,new(.62f,.63f,.65f),.24f,1,0,.0065f,.045f); wo=new Woda(r,s); mT=m.Gdzie; Ustaw(); Weze(); }
+	Transform3D DomSl=>Uk*new Transform3D(new Basis(Vector3.Up,MathF.PI/2)*new Basis(new Vector3(0,.9950376f,.09949976f),new(0,.09949976f,-.9950376f),new(-1,0,0)),new(-.288f,1.185f,.30f));
+	void Ustaw(){ var d=DomSl; bool w=Sl.NaMiejscu&&!Sl.Trzymana&&Sl.Cialo.Freeze||Sl.bezDomu; Sl.bezDomu=false; Sl.dom=d; if(w) Sl.Cialo.GlobalTransform=d; }
+	/// Wyjscie z wanny (pod spodem, z tylu) i kierunek
+	public (Vector3 p,Vector3 k) Od(int j){ var U=Uk; return (U*(j==0?new Vector3(-.30f,.392f,-.12f):j==1?new(-.30f,.392f,-.38f):new(0,.395f,-.45f)),Vector3.Down); }
+	/// Gniazdo: zawor cieply, zimny, kratka w podlodze
+	public (Vector3 p,Vector3 k) Gn(int j){ if(j<2) return (ZAW[j],Vector3.Down); var o=Od(2).p; return (new(K.Ogr(o.X,-4.62f,-3.86f),.012f,-3.5f),Vector3.Up); }
+	/// Odlozony koniec weza lezy na podlodze przed wanna
+	public Vector3 Wolny(int j)=>Uk*new Vector3(.36f+.42f,.014f,(j==0?.05f:j==1?.22f:-.14f)); public Vector3 Koniec(int j)=>Got[j]?Gn(j).p:Wolny(j);
+	/// null = da sie podlaczyc; inaczej klucz tekstu
+	public string Blad()=>!Rz.S_Jest("lazienka")||Od(0).p.DistanceTo(ZAW[0])>Zasieg||Od(2).p.DistanceTo(Gn(2).p)>Zasieg?"woda_daleko":null;
+	void Weze(){ for(int j=0;j<3;j++){ var g=Gn(j).p; var o=Od(j).p; float L=K.Ogr(j<2?((g-o) with{Y=0}).Length()*1.12f+1.55f:((g-o) with{Y=0}).Length()*1.12f+.62f,1.5f,4.6f); if(we[j]!=null&&MathF.Abs(L-dl[j])<.25f) continue; we[j]?.W.QueueFree(); dl[j]=L; we[j]=j<2?new Lina(Rz.Wezel,Rz.Kol,L,.0085f,j==0?new Vector3(.58f,.50f,.50f):new(.50f,.53f,.60f),.34f,.85f,0,.0052f,.055f):new Lina(Rz.Wezel,Rz.Kol,L,.019f,new Vector3(.36f,.37f,.38f),.62f,0,0,.011f,.06f); we[j].Sztywnosc=.04f; we[j].Luk=8; } }
+	public void Krok(float dt){ if(M.Gdzie.Origin.DistanceSquaredTo(mT.Origin)>1e-7f||M.Gdzie.Basis.X.Dot(mT.Basis.X)<.99999f){ mT=M.Gdzie; Ustaw(); Weze(); } var U=Uk; var a=U*new Vector3(-.300f,1.045f,-.25f); var T=Sl.Cialo.GlobalTransform; var kon=T*(Sl.KoniecL??Vector3.Zero); if(!Sl.Trzymana&&!Sl.Cialo.Freeze){ var d=kon-a; if(d.Length()>1.7f){ var n=d.Normalized(); float vr=Sl.Cialo.LinearVelocity.Dot(n); Sl.Cialo.LinearVelocity-=n*(MathF.Max(0,vr)+MathF.Min(3,(d.Length()-1.7f)*12)); Sl.Ozyw(); } } waz.Krok(dt,a,kon,Vector3.Down,-T.Basis.X.Normalized());
+		for(int j=0;j<3;j++){ var (o,k)=Od(j); (Vector3 p,Vector3 k) b=Trzyma==j&&Dlon_!=null?Dlon_():Got[j]?Gn(j):(Wolny(j),U.Basis.X*-1); if(Trzyma==j){ spada[j]=b.p; vS[j]=0; } else if(!Got[j]&&spada[j] is Vector3 s){ /*upuszczony koniec spada i zostaje przy wannie*/ vS[j]+=9.8f*dt; var c=Wolny(j); s.Y=MathF.Max(c.Y,s.Y-vS[j]*dt); if(s.Y<=c.Y+.001f) s=s.MoveToward(c,dt*1.1f); spada[j]=s.DistanceTo(c)<.004f?null:s; b.p=s; } else spada[j]=null; we[j].Krok(dt,o,b.p,k,b.k); }
+		wo.KrokSl(dt); }
+	public void Usun(){ if(Sl.Trzymana) return; Rz.Skresl(Sl); waz.W.QueueFree(); foreach(var w in we) w.W.QueueFree(); wo.Usun(); }
+	// ---- siatka z modelu ma wlasny, nieruchomy waz i sluchawke: wycinamy je raz, bo tu sa prawdziwe
+	static readonly HashSet<Mesh> czyste=new(); static readonly FieldInfo fW=typeof(Salon).GetField("wzory",BindingFlags.NonPublic|BindingFlags.Instance);
+	internal static void Oczysc(ISalon s){ if(s is not Salon q||fW?.GetValue(q) is not Dictionary<string,WzorA> d||!d.TryGetValue("wanna2",out var w)||w.Siatka==null||czyste.Contains(w.Siatka)) return; try{ var n=Wytnij(w.Siatka); czyste.Add(n); var st=w.Siatka; w.Siatka=n; foreach(var m in q.Meble) if(m.Wzor.Typ=="wanna2") foreach(var c in m.Wezel.FindChildren("*","MeshInstance3D",true,false)) if(c is MeshInstance3D g&&g.Mesh==st) g.Mesh=n; }catch(Exception e){ GD.PushError("Wanna2: "+e); } }
+	static Mesh Wytnij(Mesh m){ var o=new ArrayMesh{ResourceName=m.ResourceName}; int ile=0; for(int i=0;i<m.GetSurfaceCount();i++){ var ar=m.SurfaceGetArrays(i); var v=ar[(int)Mesh.ArrayType.Vertex].AsVector3Array(); var ix=ar[(int)Mesh.ArrayType.Index].AsInt32Array(); var kl=new Dictionary<(int,int,int),int>(); var ro=new List<int>(); int Zn(int q){ while(ro[q]!=q) q=ro[q]=ro[ro[q]]; return q; } var id=v.Select(q=>{ var k=((int)MathF.Round(q.X*2000),(int)MathF.Round(q.Y*2000),(int)MathF.Round(q.Z*2000)); if(!kl.TryGetValue(k,out int e)){ kl[k]=e=ro.Count; ro.Add(e); } return e; }).ToArray(); for(int j=0;j<ix.Length;j+=3){ ro[Zn(id[ix[j+1]])]=Zn(id[ix[j]]); ro[Zn(id[ix[j+2]])]=Zn(id[ix[j]]); }
+			var ab=new Dictionary<int,(Vector3 a,Vector3 b)>(); for(int j=0;j<v.Length;j++){ int k=Zn(id[j]); ab[k]=ab.TryGetValue(k,out var g)?(g.a.Min(v[j]),g.b.Max(v[j])):(v[j],v[j]); } var zle=ab.Where(e=>{ var (a,b)=e.Value; var s=b-a; return a.X>-.34f&&b.X<0&&a.Y>.6f&&(a.Z>.2f&&b.Z<.36f&&s.Y>.05f /*glowica i raczka*/||s.Y>.15f&&s.X<.3f&&s.Z>.25f&&b.Y<1.25f /*waz*/); }).Select(e=>e.Key).ToHashSet(); ile+=zle.Count;
+			var ni=new List<int>(); for(int j=0;j<ix.Length;j+=3) if(!zle.Contains(Zn(id[ix[j]]))){ ni.Add(ix[j]); ni.Add(ix[j+1]); ni.Add(ix[j+2]); } if(ni.Count==0) continue; ar[(int)Mesh.ArrayType.Index]=ni.ToArray(); o.AddSurfaceFromArrays(Mesh.PrimitiveType.Triangles,ar,null,null,m is ArrayMesh am?(Mesh.ArrayFormat)((long)am.SurfaceGetFormat(i)&(0xFFFL<<13)):0); o.SurfaceSetMaterial(o.GetSurfaceCount()-1,m.SurfaceGetMaterial(i)); } if(Foto.Arg("dbg")!=null) GD.Print($"wanna2: wyciete czesci {ile}"); return o; }
+}
+public sealed partial class Rzeczy{
+	readonly List<Przylacze> przyl=new(); public IReadOnlyList<Przylacze> Przylacza=>przyl; internal HashSet<string> WodaZapis; System.Text.Json.JsonElement slJ; Dane slD; internal bool S_Jest(string p)=>Rozb?.Jest(p)??false;
+	/// Sluchawka tej wanny (null = wanna z salonu)
+	public Rzecz DrugiPrysznic(IMebel m)=>przyl.FirstOrDefault(p=>p.M==m)?.Sl; public Przylacze PrzylaczeSl(Rzecz x)=>przyl.FirstOrDefault(p=>p.Sl==x);
+	/// Mapa wysokosci (klaki, krople, dlonie) musi zapomniec stara podloge, gdy stanie, zniknie albo przesunie sie mebel
+	float tKolZ; IRozbudowa zmR; void KrokKolumn(float dt){ if(zmR!=Rozb){ zmR=Rozb; Rozb.Zmiana+=()=>{ Kol.Zapomnij(); tKolZ=.3f; }; /*i jeszcze raz, gdy kolizja mebla jest juz w fizyce*/ } if(tKolZ>0&&(tKolZ-=dt)<=0) Kol.Zapomnij(); }
+	/// Woda z tej sluchawki
+	public Woda WodaSl(Rzecz x)=>PrzylaczeSl(x)?.Wo??WodaO;
+	void KrokPrzylaczy(float dt){ if(odp0==null) Odplywy(); if(Rozb==null) return; KrokKolumn(dt); for(int i=przyl.Count-1;i>=0;i--) if(!Rozb.Meble.Contains(przyl[i].M)){ przyl[i].Usun(); przyl.RemoveAt(i); } foreach(var m in Rozb.Meble) if(m.Wzor.Typ=="wanna2"&&m is MebelA&&slD!=null&&przyl.All(p=>p.M!=m)){ string id="sluchawka_"+m.Id; if(Id(id)!=null) continue; Dodaj(slD,slJ,id); var x=Id(id); x.Wisi=true; x.bezDomu=true; var p=new Przylacze(this,m,x); if(WodaZapis?.Remove(m.Id)==true) for(int j=0;j<3;j++) p.Got[j]=true; przyl.Add(p); } foreach(var p in przyl) p.Krok(dt); }
+}
+public abstract partial class Wykonawca{
+	/// Podlacza (albo odlacza) weze jeden po drugim; mozna przerwac i dokonczyc pozniej
+	public bool PodlaczWode(Przylacze p,Func<bool> trwa=null,bool odlacz=false){ if(zad!=null||p==null||r[0]!=null||r[1]!=null||Niesie!=null||NaSmyczy!=null||Suwa!=null||p.Trzyma>=0) return false; if(!odlacz&&p.Blad() is string b){ Powiedz(b); return false; } Zacznij(ZWodaP(p,trwa??(()=>true),odlacz)); limZad=120; return true; }
+	IEnumerator ZWodaP(Przylacze p,Func<bool> trwa,bool odl){ IEnumerator e; bool pierw=true; for(int n=0;n<3;n++){ int j=odl?2-n:n; if(p.Got[j]!=odl) continue; if(!pierw&&!trwa()) break; pierw=false;
+			// chwyt za koncowke: na podlodze palce w dol, przy zaworze dlon obejmuje ja od boku
+			Transform3D Ch(Vector3 c,bool dol){ var f=Cialo.Basis.X; var pr=Cialo.Basis.Z; return dol?new(Rzecz.Rm(f*.55f+Vector3.Down*.75f-pr*.15f,f*.6f+Vector3.Up*.6f+pr*.35f),c+Vector3.Up*.045f-f*.045f):new(Rzecz.Rm(f*.95f+Vector3.Up*.12f-pr*.2f,pr*.92f+Vector3.Up*.25f),c+Vector3.Down*.045f-f*.075f+pr*.022f); }
+			var s=p.Koniec(j); bool sd=s.Y<.5f; e=Zblizenie(s,.60f,.42f); while(e.MoveNext()) yield return null; e=Dlon(0,()=>Ch(s,sd),.55f,.05f,.1f); while(e.MoveNext()) yield return null; siega=true; e=Dosiegnij(0,()=>Ch(s,sd),.03f,1.6f); while(e.MoveNext()) yield return null; siega=false; if(!sd){ e=Dokrec(p.Gn(j).p,Ch,false); while(e.MoveNext()) yield return null; }
+			Postac.Zacisk(0,.6f); DzwD.Graj("wez",s,.4f); var relH=Postac.Dlon(0).Orthonormalized().AffineInverse()*s; relH=relH.Length()>.12f?relH.Normalized()*.12f:relH; p.Dlon_=()=>{ var H=Postac.Dlon(0).Orthonormalized(); return (H*relH,(-H.Basis.X*.4f+Vector3.Down*.5f).Normalized()); }; p.Trzyma=j; p.Got[j]=false;
+			// niesie koncowke przed soba do gniazda
+			var c=odl?p.Wolny(j):p.Gn(j).p; bool cd=c.Y<.5f; Transform3D Nies()=>new(Rzecz.Rm(Cialo.Basis.X*.95f-Vector3.Up*.1f,Cialo.Basis.Z*.8f+Vector3.Up*.5f),Cialo*new Vector3(.36f,1.0f,.16f)); patrzNa=null; Postac.Poza=PozaCz.Stoi; e=Dlon(0,Nies,.45f,.02f); while(e.MoveNext()) yield return null; var (_,mx)=Zas(c.Y); var st=Stanowisko(c,MathF.Min(.44f,mx-.03f),mx); var id=Podejdz(st,.03f); while(id.MoveNext()){ wym[0]=Nies(); yield return null; }
+			patrzNa=c; Postac.Poza=Zas(c.Y).p; e=Czekaj(.15f); while(e.MoveNext()){ wym[0]=Nies(); yield return null; } Vector3 kc=p.Gn(j).k; Transform3D Do(Vector3 g){ var H=Ch(g,cd); var q=H*relH; H.Origin+=g-q; return H; } e=Dlon(0,()=>Do(c),.6f,.03f); while(e.MoveNext()) yield return null; siega=true; e=Dosiegnij(0,()=>Do(c),.03f,2f); while(e.MoveNext()) yield return null; siega=false; bool ok=p.Dlon_().p.DistanceTo(c)<.13f;
+			if(!ok){ p.Trzyma=-1; p.Dlon_=null; Pusc(0); Powiedz("nie_siega"); break; } if(!odl){ // dosuniecie i dokrecenie nakretki
+				var od=p.Dlon_; var p0=od().p; float t=0; p.Dlon_=()=>(p0.Lerp(c,Kr(K.Ogr(t/.18f,0,1))),kc); while(t<.2f){ t+=dt; wym[0]=Do(c); yield return null; } DzwD.Graj("zatrzask",c,.5f); if(!cd){ e=Dokrec(c,(q,_)=>Do(q),true); while(e.MoveNext()) yield return null; } else { t=0; while(t<.35f){ t+=dt; var H=Do(c); H.Origin+=Vector3.Down*.012f*MathF.Sin(t/.35f*MathF.PI); wym[0]=H; yield return null; } } p.Got[j]=true; } p.Trzyma=-1; p.Dlon_=null; Postac.Zacisk(0,.1f); Pusc(0); e=Czekaj(.12f); while(e.MoveNext()) yield return null; }
+		if(p.Trzyma>=0){ p.Trzyma=-1; p.Dlon_=null; } if(!odl&&p.Podlaczona){ Powiedz("woda_ok"); Fabryka.Dzwiek?.Graj("kran",p.Sl.Cialo.GlobalPosition,.6f); } else if(odl&&p.Ile==0) Powiedz("woda_odl"); }
+	/// Krecenie nakretka: nadgarstek obraca sie, puszcza, wraca i lapie znowu
+	IEnumerator Dokrec(Vector3 c,Func<Vector3,bool,Transform3D> Ch,bool dokr){ for(int k=0;k<3;k++){ float t=0; while(t<1){ t=MathF.Min(1,t+dt/.52f); float u=t<.62f?Kr(t/.62f):1-Kr((t-.62f)/.38f),kat=(dokr?-1:1)*(u-.5f)*.85f; Postac.Zacisk(0,t<.62f?.65f:.25f); var H=Ch(c,false); var R=new Basis(Vector3.Up,kat); wym[0]=new(R*H.Basis,c+R*(H.Origin-c)); yield return null; } if(k%1==0) DzwD.Graj("skrzyp",c,.16f); } }
+}
+public sealed partial class Gracz{
+	sealed class BWoda:IInterakcja{ readonly Gracz g; readonly Przylacze p; public BWoda(Gracz g_,Przylacze p_){ g=g_; p=p_; } bool Odl=>g.Zp?.TrybUrzadzania==true; public Vector3 Miejsce=>p.Od(1).p+Vector3.Up*.45f; public float Zasieg=>2.2f; public string Opis=>g.rz(0)!=null||g.rz(1)!=null||g.Niesie!=null||p.Trzyma>=0?null:Odl?p.Ile>0?TxD.T("woda_od"):null:p.Podlaczona?null:TxD.T("woda_pod"); public float Przytrzymaj=>0; public void Akcja(IGracz _){ bool o=Odl; g.PodlaczWode(p,()=>true,o); } }
+	readonly Dictionary<Przylacze,BWoda> bwo=new(); IEnumerable<IInterakcja> InterWoda(){ foreach(var p in Rz.Przylacza){ if(!bwo.TryGetValue(p,out var b)) bwo[p]=b=new BWoda(this,p); yield return b; } }
+}

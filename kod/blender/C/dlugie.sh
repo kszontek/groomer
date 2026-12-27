@@ -1,0 +1,2 @@
+# dlugie.sh plik.png id... : sylwetka wlosow: przod, skos, tyl, po dojsciu 1.4 m/s i zatrzymaniu nie dotyczy (ruch=staly)
+O=$1; shift; A=(); for i in "$@"; do A+=("ids=$i salon=stol_ja kam=1.3,1.55,0 cel=0,1.35,0 fov=36" "ids=$i salon=stol_ja kam=1.0,1.55,1.0 cel=0,1.35,0 fov=36" "ids=$i salon=stol_ja sc=obrot kam=1.3,1.55,0 cel=0,1.35,0 fov=36"); done; timeout 100 bash /d/gra/groomer_prace/C/blender/kadry.sh $O 520x640 "${A[@]}" 2>&1 | grep -i error
