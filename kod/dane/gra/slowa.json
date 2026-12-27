@@ -1,0 +1,1756 @@
+{
+"powitanie": {
+"k1": [
+[
+"Przepraszam, znowu spóźniłam się o kwadrans i rozlałam kawę na szalik.",
+"Sorry, I am fifteen minutes late again and spilled coffee down my scarf."
+],
+[
+"Hej, biegnę prosto od klienta, który chciał powiększyć logo o dwieście procent.",
+"Hey, running straight from a client who wanted the logo two hundred percent bigger."
+],
+[
+"Mam na sobie dwa różne buty, ale przynajmniej {0} wciąż trzyma fason.",
+"I am wearing two different shoes, yet somehow {0} still looks composed."
+],
+[
+"Dzień dobry, mój kalendarz znowu ze mną przegrał, a {0} nie pomaga.",
+"Good morning, my calendar lost the fight again and {0} is not helping."
+],
+[
+"Ledwo żyję po trzech projektach, a {0} i tak wygląda na bardziej wyspaną istotę.",
+"I barely survived three deadlines and {0} still looks better rested than me."
+],
+[
+"Wpadłam na sekundę między poprawkami, obiecuję nie zasnąć przy ladzie.",
+"Popped in between client revisions, I promise not to nap on your counter."
+]
+],
+"k2": [
+[
+"Dzień dobry, przyszłam punktualnie i mam wydrukowaną listę trzech uwag.",
+"Good morning, I arrived right on time with a printed list of three notes."
+],
+[
+"Zaczniemy od sprawdzenia harmonogramu, bo {0} nie znosi zbędnej zwłoki.",
+"Let us start by checking the schedule, since {0} dislikes unnecessary delays."
+],
+[
+"Wiem, że bywam wymagająca, ale chodzi o dobro mojego domowego tyrana.",
+"I know I can be demanding, it is all for the sake of my little house tyrant."
+],
+[
+"Przyniosłam własne notatki z ostatniej wizyty, tym razem bez niespodzianek.",
+"I brought my notes from the last visit, so no surprises this time please."
+],
+[
+"Dzień dobry, mam nadzieję, że temperatura wody jest dziś co do stopnia.",
+"Hello, I trust the bath water temperature is measured to the exact degree."
+],
+[
+"Proszę słuchać uważnie, zapisuję każde ustalenie w moim czerwonym zeszycie.",
+"Please listen closely, I am logging every detail inside my red notebook."
+]
+],
+"k3": [
+[
+"Dzień dobry, wbiegłam tu z rozgrzewki, a {0} wygrywa ze mną tempo.",
+"Morning, I jogged here as a warmup and {0} still beat my pace."
+],
+[
+"Meldujemy się na mecie pierwszego kilometra, gotowi na krótką serię.",
+"Checking in at kilometer one, warmed up and ready for a brisk session."
+],
+[
+"Od rana mam już osiem kilometrów w nogach, więc {0} czeka na prysznic.",
+"Already got five miles in today, so {0} earned a proper post run wash."
+],
+[
+"Hej, dzisiaj tylko krótki przystanek serwisowy przed naszym wieczornym biegiem.",
+"Hey, just a quick pit stop today before our evening tempo session."
+],
+[
+"Tętno w normie, buty zawiązane, a {0} jak zwykle rwie się do przodu.",
+"Heart rate steady, laces tight, and {0} is straining at the start line."
+],
+[
+"Przyspieszyłam o pół minuty na kilometr, żeby zdążyć przed tłumem.",
+"Cut half a minute off my mile pace just to beat the morning rush."
+]
+],
+"k4": [
+[
+"Dzień dobry kochanie, przyniosłam słoiczek kompotu, a wnuki kazały pozdrowić.",
+"Hello dear, I brought a slice of warm pie and my grandkids send their love."
+],
+[
+"Ojej, jak tu ładnie pachnie, prawie jak w kuchni przy lepieniu pierogów.",
+"Oh my, it smells so lovely in here, almost like apple pie fresh from the oven."
+],
+[
+"Przyszłam z moim słoneczkiem, bo wnuczka stwierdziła, że czas na fryzjera.",
+"Brought my little sunshine in because my granddaughter said it is haircut day."
+],
+[
+"Spokojnie skarbie, nie spiesz się, u mnie pierogi też nigdy nie lubią pośpiechu.",
+"Take your time sweetie, good homemade pie never likes being rushed either."
+],
+[
+"Dzień dobry, {0} ma dzisiaj większą tremę niż mój wnuk przed maturą.",
+"Good morning, {0} looks more nervous than my grandson before his big exam."
+],
+[
+"Wzięłam ze sobą cieplutki kocyk, bo czasem przy drzwiach lekko zawiewa.",
+"I packed a cozy blanket in case a draft sneaks in near the grooming table."
+]
+],
+"k5": [
+[
+"Hej, {0} wymaga pilnego przeglądu, bo od wczoraj rzuca wyjątkami.",
+"Hey, {0} needs an urgent patch since yesterday broke the build."
+],
+[
+"Dzień dobry, wersja domowa mojego zwierzaka chyba zgubiła połowę dokumentacji.",
+"Morning, my pet seems to be running on missing documentation this week."
+],
+[
+"Wstałam o świcie, naprawiłam dwa serwery, a teraz {0} czeka w kolejce.",
+"Woke up at dawn, fixed two servers, and now {0} is first in the queue."
+],
+[
+"Zgłaszam nowy bilet priorytetowy, bo futro wchodzi w nieskończoną pętlę.",
+"Filing a high priority ticket because this shedding hit an infinite loop."
+],
+[
+"Hej, obiecuję, że nie próbowałam restartować swojego zwierzaka w domu.",
+"Hi, I promise I did not try turning my little monster off and on again."
+],
+[
+"Zostawiam produkcję w twoich rękach, w logach panuje pełny chaos.",
+"Leaving production in your hands, the daily logs are pure chaos right now."
+]
+],
+"k6": [
+[
+"Dzień dobry, kurtyna idzie w górę, a oto mój najmniejszy dramat.",
+"Good morning, the curtain rises and here enters my finest little drama."
+],
+[
+"Och, cóż za światło w tym salonie, aż chce się wygłosić monolog.",
+"Oh, the lighting in this salon practically begs for a grand monologue."
+],
+[
+"Przybywamy prosto po próbie generalnej, {0} wymaga godnej oprawy.",
+"We arrive straight from dress rehearsal and {0} demands a proper spotlight."
+],
+[
+"Błagam o chwilę uwagi, nadchodzi premiera sezonu na tej właśnie ladzie.",
+"A moment of silence please, the premiere of the season begins right here."
+],
+[
+"Dzisiaj nastrój mam tragiczny, bo w garderobie zabrakło złotego szala.",
+"My mood is sheer tragedy today because my gold scarf vanished backstage."
+],
+[
+"Wkroczyliśmy w drugi akt tygodnia, a mój domowy tyran żąda owacji.",
+"Act two of the week begins and my little tyrant demands a standing ovation."
+]
+],
+"k7": [
+[
+"Dzień dobry, zostawiłem klucz w warsztacie, a {0} ma dziś wielki dzień.",
+"Morning, I left my wrench at the shop because {0} has a big day today."
+],
+[
+"Hej, cały dzień w smarze, a teraz robię delikatną przerwę przy ladzie.",
+"Hey, spent all morning under a hood, now taking a gentle break right here."
+],
+[
+"Przyszedłem spokojnie, bez pośpiechu, bo {0} lubi, jak się mówi cicho.",
+"No rush at all today, {0} appreciates a calm voice and steady hands."
+],
+[
+"Wiesz, naprawiam silniki bez mrugnięcia, a tu zaraz się wzruszę.",
+"Look, I rebuild heavy engines calmly, yet this tiny face still melts me."
+],
+[
+"Dzień dobry, przyprowadziłem swoje oczko w głowie na małe polerowanie.",
+"Hello, brought my pride and joy in for a gentle buff and wax today."
+],
+[
+"Spokojna głowa, {0} nie gryzie, tylko udaje groźnego mechanika.",
+"Relax, {0} never causes trouble, just likes acting like a tough shop boss."
+]
+],
+"k8": [
+[
+"Dzień dobry, przybywamy jak rzymski legion po długim marszu przez błoto.",
+"Good morning, we arrive like a tired legion after a long muddy march."
+],
+[
+"Proszę spojrzeć, oto żywy dowód, że epoka kamienia jeszcze nie minęła.",
+"Behold living proof that the wild stone age has not fully ended yet."
+],
+[
+"Zapisuję dzisiejszą wizytę w kronice jako kolejny akt naszej dyplomacji.",
+"Recording today in the chronicle as another chapter of delicate diplomacy."
+],
+[
+"Witam serdecznie, {0} traktuje kąpiel jak oblężenie średniowiecznej twierdzy.",
+"Greetings, {0} treats bath time like the siege of a medieval fortress."
+],
+[
+"Przyszedłem z białą flagą i nadziejami godnymi traktatu pokojowego.",
+"I arrive waving a white flag with hopes worthy of a grand peace treaty."
+],
+[
+"W historii ludzkości bywały spokojniejsze poranki, ale {0} zawsze wygrywa.",
+"History records calmer mornings, yet {0} always wins the house vote."
+]
+]
+},
+"powrot": {
+"k1": [
+[
+"Znowu my, tym razem tylko dziesięć minut po czasie, biję swój rekord.",
+"Back again, only ten minutes late today, which is a personal record."
+],
+[
+"Hej, pamiętasz mnie? Nadal nie ogarniam warstw w życiu ani grafiku.",
+"Hey, remember me? I still cannot manage my layers or my daily schedule."
+],
+[
+"Wracam jak bumerang po poprawkach klienta, dobrze widzieć znajomy kąt.",
+"Bouncing back like a revision email, glad to see this familiar counter."
+]
+],
+"k2": [
+[
+"Wróciłam z nowym zeszytem, poprzedni skończył się na samych pochwałach.",
+"I am back with a fresh notebook, the old one filled up with notes and praise."
+],
+[
+"Ponownie punktualnie co do minuty, możemy kontynuować naszą współpracę.",
+"Right on the minute once again, ready to continue our fine arrangement."
+],
+[
+"Skoro ostatnio poszło przyzwoicie, daję wam zaufanie na kolejną wizytę.",
+"Since last time went fairly well, you have earned another slot on my list."
+]
+],
+"k3": [
+[
+"Kolejne okrążenie zaliczone, wracamy na regularny serwis po pięćdziesięciu kilometrach.",
+"Another lap done, returning for our tune up after thirty solid miles."
+],
+[
+"Dobrze znowu tu wpaść, {0} zna już drogę z zamkniętymi oczami.",
+"Great to drop in again, {0} knows this route with eyes closed by now."
+],
+[
+"Tym razem dołożyłam interwały pod górkę, ale wpadamy jak zawsze punktualnie.",
+"Added hill sprints today and still made it to your door right on pace."
+]
+],
+"k4": [
+[
+"Znowu przychodzę kochanie, wnuki wciąż pytają, czy w salonie są ciastka.",
+"Back again dear, the grandkids keep asking if you still serve fresh pie."
+],
+[
+"Jak tu miło wrócić, czuję się jak przy rodzinnym stole w niedzielę.",
+"Always so cozy coming back here, feels just like Sunday dinner at home."
+],
+[
+"Minął miesiąc, pierogi wystygły trzy razy, więc czas na naszą wizytę.",
+"Another month flew by and six pies vanished, so here we are once more."
+]
+],
+"k5": [
+[
+"Wracamy na comiesięczną aktualizację, poprzednia wersja działała całkiem stabilnie.",
+"Back for the monthly update, the previous release ran surprisingly smooth."
+],
+[
+"Hej, pamięć podręczna znowu zapchana sierścią, potrzebuję znajomego zespołu.",
+"Hey, the cache is clogged with fur again, glad to see the trusted dev team."
+],
+[
+"Zgłaszam się na regularny przegląd systemu, bez nagłych awarii tym razem.",
+"Checking in for scheduled maintenance, zero emergency crashes so far."
+]
+],
+"k6": [
+[
+"Czas na bis, bo nasza poprzednia scena porwała całą widownię.",
+"Time for an encore, our last performance thrilled the whole street."
+],
+[
+"Oto powrót wielkiego duetu na tę samą skromną, lecz magiczną scenę.",
+"Behold the return of our grand duo to this humble yet magical stage."
+],
+[
+"Znowu w progach tej świątyni stylu, kurtyna już lekko drży z emocji.",
+"Back inside this temple of style, I swear the curtain trembles with joy."
+]
+],
+"k7": [
+[
+"Znowu wpadam, bo u was {0} nie robi dramatów jak przy odpalaniu silnika.",
+"Dropping back in because {0} behaves calmer here than my old truck."
+],
+[
+"Hej, stary dobry warsztat dla mojego pupila, miło znowu uścisnąć dłoń.",
+"Hey, good old garage for my little buddy, always nice seeing you folks."
+],
+[
+"Wróciłem spokojnie, nawet w roboczych butach czuję się tu jak w domu.",
+"Back again, even in my greasy work boots I feel right at home here."
+]
+],
+"k8": [
+[
+"Zgodnie z tradycją wracamy na miejsce dawnego triumfu, bez strat własnych.",
+"By tradition we return to the site of our past triumph, zero casualties."
+],
+[
+"Drugi rozdział naszej kroniki otwiera się właśnie w tym zacnym salonie.",
+"Chapter two of our noble chronicle opens right here in your fine salon."
+],
+[
+"Historia lubi się powtarzać, oby i dziś skończyło się godnym kompromisem.",
+"History loves to repeat itself, may today end in another fair truce."
+]
+]
+},
+"zgoda": {
+"k1": [
+[
+"Super, ufam twojemu oku, ja i tak ledwo odróżniam własne odcienie szarości.",
+"Sounds great, I trust your eye, I barely tell my own shades of gray apart."
+],
+[
+"Jasne, zrób jak uważasz, twoje poprawki zawsze brzmią lepiej niż moich klientów.",
+"Sure, go for it, your edits sound way smarter than my usual client notes."
+],
+[
+"Dobra myśl, zapisuję sobie, że profesjonalizm jednak wygrywa z improwizacją.",
+"Good call, making a mental note that planning actually beats winging it."
+]
+],
+"k2": [
+[
+"Zgadzam się, ale dopiszę ten punkt w moim zeszycie, żeby nie uciekł.",
+"Fair enough, I will jot that down in my notebook so nothing slips away."
+],
+[
+"No dobrze, brzmi rozsądnie, w końcu znam się na listach, nie na nożyczkach.",
+"All right, that sounds sensible, I know checklists better than shears."
+],
+[
+"Akceptuję tę sugestię, cenię fachowców, którzy nie owijają w bawełnę.",
+"I accept that suggestion, I respect experts who skip the empty fluff."
+]
+],
+"k3": [
+[
+"Biorę w ciemno, dobra strategia to jak równe tempo na długim dystansie.",
+"Sold, a smart plan is just like holding steady splits on a long run."
+],
+[
+"Świetnie, słucham trenera na swoim boisku, zaczynajmy rozgrzewkę.",
+"Awesome, I always listen to the coach on their turf, let us get moving."
+],
+[
+"Zgoda, krótsza trasa i lepszy efekt, dokładnie tak lubię pracować.",
+"Deal, shorter route and cleaner finish, just how I like to train."
+]
+],
+"k4": [
+[
+"Jak mówisz kochanie, to pewnie masz rację, ja się na modzie nie znam.",
+"If you say so dear, you know best, fashion left me behind decades ago."
+],
+[
+"Dobrze skarbie, ufam ci tak samo jak własnemu przepisowi na szarlotkę.",
+"Alright sweetie, I trust your hands as much as my own apple pie crust."
+],
+[
+"W porządku, słucham mądrzejszych, wnuki też mi zawsze radzą to samo.",
+"Very well, I listen to folks who know their craft, just like my grandkids."
+]
+],
+"k5": [
+[
+"Akceptuję zmianę w specyfikacji, wrzucamy to prosto do kolejnego sprintu.",
+"Approved the spec change, go ahead and merge it into the next sprint."
+],
+[
+"Brzmi jak sensowny kompromis architektoniczny, nie będę blokować wdrożenia.",
+"Sounds like a solid architectural tradeoff, I will approve the deploy."
+],
+[
+"Dobra, masz zielone światło, ty lepiej znasz ten kod niż ja.",
+"Cool, green light from me, you know this codebase better than I do."
+]
+],
+"k6": [
+[
+"Niech i tak będzie, reżyseria ma dziś ostatnie słowo przed premierą.",
+"So be it, the director holds the final word before tonight opens."
+],
+[
+"Ach, genialna intuicja, zmieniamy scenariusz bez chwili wahania.",
+"Ah, brilliant instinct, let us rewrite the script without blinking."
+],
+[
+"Przyjmuję tę wizję artystyczną, ufam twojej mistrzowskiej ręce.",
+"I embrace this artistic vision, place it gently in your master hands."
+]
+],
+"k7": [
+[
+"Jasne, jak mechanik mechanikowi, nie wcinam się w cudzą robotę.",
+"Sure thing, pro to pro, I never tell another shop how to tighten bolts."
+],
+[
+"Zgoda, masz lepszy sprzęt i pewną rękę, działaj spokojnie.",
+"Sounds good, you have the right tools and steady hands, go right ahead."
+],
+[
+"Dobra rada, tak jak nie warto oszczędzać na oleju, tak słucham ciebie.",
+"Good advice, just like skipping cheap oil, I know to trust a real pro."
+]
+],
+"k8": [
+[
+"Uznaję twój autorytet w tej dziedzinie, niczym rada starszych w senacie.",
+"I yield to your authority, much like a wise council inside the senate."
+],
+[
+"Rozsądny wniosek, podpisuję ten traktat bez zbędnych poprawek.",
+"A sensible proposal, I shall sign this treaty without further debate."
+],
+[
+"Zgadzam się, historia uczy, że warto słuchać doświadczonych rzemieślników.",
+"Agreed, history proves it pays to listen to seasoned craftspeople."
+]
+]
+},
+"odbior_dobrze": {
+"k1": [
+[
+"O rany, jak z żurnala, nawet mój najlepszy projekt nie ma takiego połysku.",
+"Oh wow, magazine ready, not even my cleanest mockup shines like that."
+],
+[
+"Padłam z zachwytu, {0} wygląda lepiej niż ja po trzech kawach.",
+"I am floored, {0} looks ten times fresher than me after three lattes."
+],
+[
+"Idealny kontrast, cudowna linia, zero poprawek, chcę to wyeksportować do życia.",
+"Perfect contrast, crisp lines, zero revisions, I want to frame this moment."
+],
+[
+"Nie wierzę własnym oczom, od dziś wysyłam tu swój grafik na stałe.",
+"I cannot believe my eyes, I am booking a permanent slot on my calendar."
+]
+],
+"k2": [
+[
+"No dobrze, przyznaję, nie mam ani jednego zastrzeżenia na mojej liście.",
+"All right, I admit it, I cannot find a single flaw for my checklist."
+],
+[
+"Och, popatrzcie tylko, {0} rozczula mnie teraz tak, że gubię powagę.",
+"Oh, just look, {0} looks so sweet I am losing my strict poker face."
+],
+[
+"Wyśmienita robota, przekażcie sobie w zespole pełną ocenę celującą.",
+"Superb execution, please pass a gold star along to your entire team."
+],
+[
+"Jestem szczerze wzruszona, wszystko dopięte jak w szwajcarskim zegarku.",
+"I am genuinely touched, every single detail is crisp and spotless."
+]
+],
+"k3": [
+[
+"Złoty medal na podium, {0} ma dziś wygląd prawdziwego rekordu życiowego.",
+"Gold medal finish, {0} is sporting a true personal best look today."
+],
+[
+"Ależ lekkość, aż chce się od razu wyskoczyć na dziesięć kilometrów.",
+"So sleek and light, makes me want to run a quick ten kilometer loop."
+],
+[
+"Pełna moc i zero oporu powietrza, profesjonalne przygotowanie do startu.",
+"Peak form and zero wind resistance, championship ready from tip to tail."
+],
+[
+"Brawo za tempo i efekt, wbiegacie prosto do pierwszej ligi salonów.",
+"Bravo on pace and finish, you just sprinted straight into the big league."
+]
+],
+"k4": [
+[
+"Ojej, jakie cudeńko, aż mi się oczy zaszkliły ze szczęścia kochanie.",
+"Oh my word, such a sweetheart, my old eyes are tearing up with joy dear."
+],
+[
+"Przepięknie, {0} błyszczy bardziej niż mój wnuk na zdjęciu z przedszkola.",
+"Gorgeous, {0} shines brighter than my grandson on picture day."
+],
+[
+"Zasługujesz na podwójną porcję pierogów, masz naprawdę złote ręce.",
+"You deserve a whole warm pie for this, you truly have magic hands."
+],
+[
+"Nie mogę się napatrzeć, wygląda jak prosto z obrazka na pudełku ciastek.",
+"I cannot stop smiling, looks straight off a vintage cookie tin lid."
+]
+],
+"k5": [
+[
+"Bezbłędne wdrożenie, zero regresji, {0} działa jak świeży system.",
+"Flawless deploy, zero regressions, {0} runs like a brand new build."
+],
+[
+"Jestem pod wrażeniem, nawet najtrudniejsze błędy w futrze zniknęły całkowicie.",
+"Seriously impressed, even the nastiest fur bugs are completely gone."
+],
+[
+"Daję dziesięć na dziesięć i nie znajduję ani jednej luki w jakości.",
+"Ten out of ten rating, I cannot locate a single flaw in the release."
+],
+[
+"Wygląda na to, że aktualizacja udała się lepiej niż moja kawa z rana.",
+"Looks like this upgrade shipped smoother than my morning espresso."
+]
+],
+"k6": [
+[
+"Arcydzieło, brawo, owacje na stojąco dla całej obsady tego salonu.",
+"A masterpiece, bravo, standing ovation for this entire brilliant cast."
+],
+[
+"Och, {0} wygląda jak gwiazda wieczoru w świetle reflektorów na premierze.",
+"Oh, {0} glows like the star of the evening under opening night lights."
+],
+[
+"Aż brakuje mi tchu z emocji, to najpiękniejszy finał całego sezonu.",
+"I am breathless with emotion, the finest finale of the whole season."
+],
+[
+"Kurtyna w dół, proszę o bis, nie sposób oderwać wzroku od tego blasku.",
+"Drop the curtain and cue the encore, nobody can look away now."
+]
+],
+"k7": [
+[
+"O kurczę, lśni lepiej niż chromowany zderzak w moim starym aucie.",
+"Man, that shines cleaner than the chrome bumper on my classic ride."
+],
+[
+"No normalnie mięknę, {0} wygląda tak słodko, że brakuje mi słów.",
+"Oh gosh I am melting, {0} looks too adorable for words right now."
+],
+[
+"Kawał dobrej roboty, aż żal wracać z tak czystym pupilem do warsztatu.",
+"Top shelf work, almost feels wrong walking back into a dusty garage."
+],
+[
+"Chylę czoła, idealne wykończenie, nie ma nawet jednej ryski na blasku.",
+"Hats off, showroom finish, not a single scuff on that gleam."
+]
+],
+"k8": [
+[
+"Doprawdy renesansowy blask, kronikarze będą o tym pisać latami.",
+"Truly a renaissance glow, chroniclers will write about this for ages."
+],
+[
+"Zwycięstwo bez jednej straty, {0} prezentuje się iście po cesarsku.",
+"Victory without a single loss, {0} looks positively imperial today."
+],
+[
+"Dawno nie widziałem tak kunsztownej pracy, niczym fresk po renowacji.",
+"Seldom have I seen finer craft, like a restored palace ceiling."
+],
+[
+"Składam wyrazy najwyższego uznania, to złoty wiek usług pielęgnacyjnych.",
+"My highest compliments, we live in a golden age of fine grooming."
+]
+]
+},
+"odbior_srednio": {
+"k1": [
+[
+"Jest całkiem nieźle, choć w paru miejscach przydałoby się jeszcze wygładzić.",
+"Pretty decent overall, though a couple spots could use one quick polish."
+],
+[
+"W miarę okej, ale wygląda to jak szybki szkic przed ostatnią poprawką.",
+"Fairly okay, feels a bit like a rough draft before final tweaks."
+]
+],
+"k2": [
+[
+"Może być, ale zanotowałam dwa drobiazgi do poprawy następnym razem.",
+"Passable enough, though I noted two tiny details for our next visit."
+],
+[
+"Nie jest źle, po prostu wiem, że potraficie dopiąć to trochę dokładniej.",
+"Not terrible, I simply know you can finish things a bit sharper."
+]
+],
+"k3": [
+[
+"Do przyjęcia, solidny środek stawki, ale na podium jeszcze trochę brakuje.",
+"Acceptable, solid mid pack finish, just a bit shy of the podium."
+],
+[
+"Bieg zaliczony, jednak czuję, że zostało w tym jeszcze trochę zapasu.",
+"Race completed, though I feel there was extra speed left on the track."
+]
+],
+"k4": [
+[
+"Nie jest najgorzej kochanie, choć wnuczka spodziewała się większego efektu.",
+"Not bad at all dear, though my granddaughter expected a bit more sparkle."
+],
+[
+"Trochę skromnie wyszło, ale najważniejsze, że {0} nadal pachnie czystością.",
+"A little plain perhaps, yet {0} smells clean and that counts for a lot."
+]
+],
+"k5": [
+[
+"Działa jako wersja robocza, ale kilka niedoróbek zostało w kodzie.",
+"Works fine as a draft build, though a few minor glitches remain."
+],
+[
+"Średni wynik, nie wymaga pilnej interwencji, lecz da się to zoptymalizować.",
+"Average result, no urgent rollback needed, yet easy to optimize later."
+]
+],
+"k6": [
+[
+"Urocze, lecz bez wielkiego finału, jaki mogła obiecywać pierwsza scena.",
+"Charming enough, yet missing the grand finale promised by act one."
+],
+[
+"Solidna rola drugoplanowa, następnym razem poproszę jednak o błysk premiery.",
+"A steady supporting role, next time I hope for full opening night dazzle."
+]
+],
+"k7": [
+[
+"W porządku, jeździ dalej, ale do pełnego polerowania jeszcze kawałek.",
+"All right, runs fine enough, just a step short of a full wax job."
+],
+[
+"Bez dramatu, ale na zlocie klasyków bym jeszcze nie wygrał nagrody.",
+"No big deal, though it would not quite steal a trophy at the car show."
+]
+],
+"k8": [
+[
+"Znośne, niczym późne średniowiecze, miało swoje jaśniejsze chwile.",
+"Tolerable, much like the late middle ages, with a few brighter spots."
+],
+[
+"Akceptowalny rozejm, choć do dawnej świetności imperium trochę brakuje.",
+"An acceptable truce, though slightly shy of the empire at its peak."
+]
+]
+},
+"odbior_zle": {
+"k1": [
+[
+"Auć, chyba wyeksportowaliście złą warstwę, ale przynajmniej śmiechu co niemiara.",
+"Ouch, feels like you exported the wrong layer, at least it gave me a laugh."
+],
+[
+"Ojej, wygląda jak mój pierwszy projekt po nieprzespanej nocy, lekko krzywo.",
+"Oh dear, this looks like my first midnight draft, a bit crooked all over."
+]
+],
+"k2": [
+[
+"Przykro mi, ale to nie spełnia moich standardów, zapisuję długą notatkę.",
+"I am sorry, this falls short of my standards, writing a long note now."
+],
+[
+"Jestem rozczarowana, choć doceniam spokój, {0} zasługuje na lepszą troskę.",
+"I am disappointed, even keeping polite, {0} deserves finer care today."
+]
+],
+"k3": [
+[
+"Niestety falstart, zeszliśmy mocno poniżej czasu i trzeba to przemyśleć.",
+"Tough false start today, way off our target pace and back to training."
+],
+[
+"Kiepski wynik na mecie, ale każdy sportowiec wie, że czasem zdarza się zadyszka.",
+"Rough finish today, though every runner knows an off day can happen."
+]
+],
+"k4": [
+[
+"Oj kochanie, chyba coś nie wyszło, jak moje pierwsze pierogi bez soli.",
+"Oh dear, something went sideways here, like my very first unsalted pie."
+],
+[
+"Szkoda skarbie, liczyłam na więcej serca, dziś nie będzie uśmiechu do zdjęcia.",
+"Such a shame sweetie, I hoped for softer care, skipping photos today."
+]
+],
+"k5": [
+[
+"Krytyczny błąd na produkcji, obawiam się, że muszę cofnąć ten odbiór.",
+"Critical bug on production, afraid I have to flag this build as broken."
+],
+[
+"Niestety test jakości nie przeszedł, {0} wymaga szybkiej poprawki.",
+"Sadly quality checks failed today, {0} needs a fast hotfix now."
+]
+],
+"k6": [
+[
+"Cóż za tragiczny finał, widownia milczy i ciężko wykrzesać choćby brawa.",
+"What a tragic finale, the audience sits silent and applause escapes me."
+],
+[
+"Serce pęka, bo dramat wkradł się nie tam, gdzie scenariusz przewidywał.",
+"My heart aches, real drama crept in where the script never invited it."
+]
+],
+"k7": [
+[
+"No nie tym razem, wyszło trochę krzywo jak źle dokręcone koło.",
+"Not quite it this time, came out crooked like a loose wheel bolt."
+],
+[
+"Powiem szczerze, nie jestem zadowolony, ale doceniam, że próbujecie bez wymówek.",
+"Honestly not thrilled today, though I respect facing it without excuses."
+]
+],
+"k8": [
+[
+"Niestety, upadek Rzymu w pigułce, choć staram się zachować stoicki spokój.",
+"Alas, the fall of Rome in miniature, though I keep my stoic calm."
+],
+[
+"Z przykrością odnotowuję porażkę tej kampanii, dyplomacja bywa trudna.",
+"I regret to record a failed campaign, diplomacy stays a tricky art."
+]
+]
+},
+"opinia5": {
+"k1": [
+[
+"Pięć gwiazdek bez wahania. Przyszłam spóźniona i roztrzepana, a wyszłam z poczuciem, że nawet moje życie da się ładnie wyrównać.",
+"Five easy stars. I showed up late and frazzled, yet walked out feeling like even my messy life got lined up neatly."
+],
+[
+"Najlepszy salon w okolicy, kolory i linie idealne, zero zbędnych poprawek. Nawet w moim portfolio nie mam równie udanej pracy.",
+"Best salon in town, clean lines and bright finish with zero client edits. Even my own portfolio rarely looks this crisp."
+],
+[
+"Serdecznie polecam wszystkim zapracowanym. {0} błyszczy po wyjściu tak mocno, że aż poprawiło mi to humor na cały tydzień.",
+"Warmly recommend for busy creatives. {0} shines so bright afterward it literally fixed my mood for the entire week."
+],
+[
+"Pełen profesjonalizm i zero nerwów mimo mojego wiecznego chaosu. Rezerwuję kolejną wizytę od razu, zanim znowu zapomnę.",
+"Total pros and zero stress despite my usual chaos. Booking the next slot right now before my calendar eats my brain again."
+]
+],
+"k2": [
+[
+"Rzadko daję pełną notę, ale moja lista uwag została dziś całkiem pusta. Dbałość o detale i spokój na najwyższym poziomie.",
+"I rarely give full marks, yet my complaint list came home totally blank. Detail and calm care at the very highest level."
+],
+[
+"Wyjątkowa punktualność i jasna komunikacja od pierwszego kroku. {0} wraca w doskonałym humorze, a to najlepszy dowód jakości.",
+"Spotless punctuality and clear notes from the very first moment. {0} came home cheerful, which proves every bit of quality."
+],
+[
+"Muszę przyznać, że nie znalazłam ani jednej rzeczy do poprawy. Zespół dokładnie słucha wskazówek i dba o komfort każdego gościa.",
+"Have to admit I found zero things to critique. The team listens carefully and treats every tiny guest with genuine respect."
+],
+[
+"Zostaję tu na stałe i wykreślam wszystkie inne miejsca z zeszytu. Trudno o równie rzetelne i ciepłe podejście w jednym miejscu.",
+"Staying here for good and crossing every rival off my notebook. Hard to find such sharp standards paired with warm hearts."
+]
+],
+"k3": [
+[
+"Absolutny rekord trasy i zasłużone pięć gwiazdek. Sprawna obsługa, świetne tempo i wynik jak prosto na okładkę magazynu.",
+"Absolute course record and five well earned stars. Smooth workflow, brisk pace, and a magazine worthy finish every time."
+],
+[
+"Wpadamy regularnie po długich treningach i nigdy nie ma potknięć. {0} wychodzi stąd z energią godną zwycięzcy wielkiego maratonu.",
+"We stop in after long training weeks and they never miss a split. {0} leaves glowing like a winner crossing the finish line."
+],
+[
+"Doskonała organizacja i zero zbędnych postojów. Człowiek czuje się jak w najlepszym zespole wsparcia przed maratonem.",
+"Superb organization and zero wasted pit stops. Feels like having the best race crew backing you before a big marathon."
+],
+[
+"Polecam każdemu, kto ceni energię i solidne wyniki. Wracamy na kolejne kilometry i na pewno znowu tu zajrzymy.",
+"Recommend to anyone who loves high energy and strong results. We are logging more miles and coming straight back here."
+]
+],
+"k4": [
+[
+"Złoci ludzie i złote serce, aż mi się miło na duszy zrobiło. Wnuki nie mogły się napatrzeć i od razu robiły zdjęcia.",
+"Golden folks with golden hearts, warmed my old soul right up. The grandkids stared in awe and snapped ten photos immediately."
+],
+[
+"Dawno nie widziałam tyle ciepła i cierpliwości w jednym salonie. {0} błyszczy teraz jak odświętne ciasto na niedzielnym stole.",
+"Haven't seen such warmth and patience in years. {0} gleams now like a prized holiday pie set on the Sunday table."
+],
+[
+"Chętnie przyniosłabym im cały talerz ciepłych pierogów w podzięce. Wychodzi się stąd spokojnie, z wielkim uśmiechem na twarzy.",
+"I would gladly bake them a whole warm pie in thanks. You walk out feeling peacefully looked after with a huge smile."
+],
+[
+"Najserdeczniej polecam starszym i młodszym. Cierpliwe podejście, zero pośpiechu i cudowny efekt, do którego chce się wracać.",
+"Heartily recommend to young and old alike. Gentle hands, zero rushing, and sweet results worth coming back for again."
+]
+],
+"k5": [
+[
+"Wersja idealna, zero błędów i błyskawiczne wdrożenie. {0} wygląda lepiej niż świeżo postawiony serwer w nowym roku.",
+"Perfect release, zero bugs, lightning quick deploy. {0} runs smoother than a brand new server rack on launch morning."
+],
+[
+"Pełna rekomendacja od wymagającej programistki. Przejrzysty proces, świetne wyczucie i stabilne rezultaty przy każdej wizycie.",
+"Full recommendation from a picky engineer. Clear workflow, smart instincts, and rock solid results on every single visit."
+],
+[
+"Najlepsza usługa konserwacyjna, jaką znalazłam w okolicy. Nawet najgorszy chaos w futrze znika bez śladu i bez paniki.",
+"Best maintenance service I have found in town. Even the nastiest fur chaos clears up smoothly without a single panic."
+],
+[
+"Daję maksymalną ocenę i wpisuję na listę zaufanych narzędzi. Taki poziom jakości naprawdę oszczędza czas i nerwy.",
+"Max rating and pinned straight to my favorite tools list. Quality like this genuinely saves time and keeps sanity intact."
+]
+],
+"k6": [
+[
+"Owacje na stojąco dla tego cudownego miejsca. Każda wizyta przypomina premierę z pełną salą i najpiękniejszym światłem.",
+"Standing ovation for this marvelous place. Every visit feels like a sold out premiere under the warmest stage lights."
+],
+[
+"Magiczny salon pełen talentu i prawdziwego wyczucia. {0} prezentuje się niczym gwiazda głównej roli na czerwonym dywanie.",
+"A magical salon bursting with talent and grace. {0} steps out glowing like the lead star hitting the grand red carpet."
+],
+[
+"Brakuje słów, by opisać mój zachwyt po ostatnim odbiorze. Czysta poezja, wspaniała atmosfera i zero zbędnego dramatu.",
+"Words fail to capture my joy after the last pickup. Pure poetry, lovely mood, and zero unwanted drama from start to finish."
+],
+[
+"Najwyższa nota od stałej bywalczyni teatrów. Z takim zespołem nawet najbardziej kapryśny widz uśmiecha się od ucha do ucha.",
+"Highest praise from a lifelong theater regular. With a cast this gifted even the pickiest guest leaves beaming with pride."
+]
+],
+"k7": [
+[
+"Solidna robota, dokładnie taka, jaką lubię w dobrym warsztacie. {0} błyszczy po wyjściu jak świeżo nawoskowane auto.",
+"Solid honest craft, just like a proper neighborhood garage. {0} rolls out gleaming like a freshly waxed weekend cruiser."
+],
+[
+"Wielki szacunek za spokój i delikatne ręce. Nie spodziewałem się, że aż tak się wzruszę przy zwykłym odbiorze z salonu.",
+"Huge respect for their calm pace and gentle hands. Never figured a regular pickup would make a big mechanic go soft."
+],
+[
+"Najlepsze miejsce w mieście, wracam tu bez zastanowienia. Widać, że ludzie znają swój fach i kochają każdego zwierzaka.",
+"Best spot in town, coming back without a second thought. You can tell these folks know their trade and care deeply."
+],
+[
+"Pięć gwiazdek za cierpliwość, brak pośpiechu i szczery uśmiech. Nawet ja w roboczych butach czuję się tu bardzo dobrze.",
+"Five stars for patience, calm pacing, and honest smiles. Even walking in wearing greasy work boots feels welcome here."
+]
+],
+"k8": [
+[
+"Doprawdy wzorowy przybytek, godny zapisania w miejskich kronikach. Spokój, kunszt i efekty budzące podziw całej ulicy.",
+"A truly exemplary salon worthy of the city chronicles. Calm discipline, fine craft, and results admired down the block."
+],
+[
+"Moje najwyższe uznanie dla tej szlachetnej pracowni. {0} wygląda teraz tak dostojnie jak prawdziwy gość królewskiego pałacu.",
+"My highest esteem for this noble workshop. {0} carries the quiet dignity of a royal guest leaving the grand palace."
+],
+[
+"Rzadko spotyka się dziś taką precyzję i kulturę osobistą. Z przyjemnością polecam tę placówkę każdemu miłośnikowi tradycji.",
+"Such precision and courtesy are rare in our modern age. I gladly recommend this fine house to lovers of classic craft."
+],
+[
+"Pięć gwiazdek bez najmniejszego wahania. Historia uczy, że mistrzów poznaje się po detalach, a tu każdy detal błyszczy.",
+"Five stars without a shred of doubt. History teaches us masters show in details, and every detail shines brilliantly here."
+]
+]
+},
+"opinia4": {
+"k1": [
+[
+"Cztery gwiazdki, bo wyszło naprawdę ładnie i schludnie. Tylko trochę dłużej czekałam, ale akurat nadgoniłam maile.",
+"Four stars because everything looked really neat and bright. Slight wait at pickup, yet I caught up on client emails."
+],
+[
+"Bardzo fajny salon i sympatyczne podejście do roztrzepanych gości. Jedna drobnostka wymagała poprawki, ale efekt super.",
+"Very nice salon with patient energy for scattered guests. One tiny detail needed a nudge, still a lovely final look."
+]
+],
+"k2": [
+[
+"Porządna robota, prawie bez zarzutu na mojej długiej liście. Zabrakło drobnego dopieszczenia przy detalach, stąd czwórka.",
+"Respectable work, nearly spotless against my checklist. Missed one tiny finishing touch, hence a fair four stars today."
+],
+[
+"Dobra organizacja i uprzejmy zespół, doceniam rzeczowe podejście. Gdyby nie drobne spóźnienie, byłaby pełna piątka.",
+"Good structure and polite staff, I respect their clear tone. Without a tiny delay at the counter it would be five stars."
+]
+],
+"k3": [
+[
+"Mocne cztery gwiazdki za energię i dobry rezultat. Na kolejnym okrążeniu chętnie zobaczę jeszcze szybsze tempo odbioru.",
+"Strong four stars for solid energy and clean results. Next lap around I would love a slightly faster handoff at pickup."
+],
+[
+"Świetne miejsce na regularne wizyty między biegami. Wynik naprawdę cieszy oko, choć do rekordu zabrakło kilku detali.",
+"Great spot for regular stops between training runs. Results look great, just a few inches shy of an all time record."
+]
+],
+"k4": [
+[
+"Ciepłe, miłe miejsce i dobrzy ludzie z cierpliwością. Odejmuję jedną gwiazdkę tylko za mały przeciąg przy samych drzwiach.",
+"Warm friendly spot with wonderfully patient folks. Taking off one tiny star solely for a chilly draft near the front door."
+],
+[
+"Bardzo ładnie i czysto, wnuki od razu chwaliły wygląd. Następnym razem poproszę tylko o odrobinę spokojniejszą muzykę.",
+"Very neat and tidy, the grandkids praised the look immediately. Next visit I will just ask for slightly softer music."
+]
+],
+"k5": [
+[
+"Solidna czwórka, prawie bez zastrzeżeń w końcowym raporcie. Drobne opóźnienie nie popsuło wrażenia, pewnie jeszcze wrócimy.",
+"Solid four stars, nearly spotless in the final log. A tiny delay did not spoil the experience, likely returning soon."
+],
+[
+"Dobrze wykonana praca i jasna komunikacja bez zbędnego szumu. Zostawiam jedną gwiazdkę w zapasie na przyszłą optymalizację.",
+"Well executed work with clear notes and zero fluff. Saving the fifth star for future speed tweaks on the next build."
+]
+],
+"k6": [
+[
+"Urokliwy spektakl i bardzo przyjemna atmosfera w całym lokalu. Zabrakło odrobiny błysku w samym finale, ale i tak brawo.",
+"A charming show with lovely mood throughout the shop. Missing a touch of sparkle in the finale, still warm applause."
+],
+[
+"Bardzo udana wizyta, {0} wszędzie zbiera teraz zachwycone spojrzenia. Cieplejsze światło dałoby bez wahania pełną pulę.",
+"Very pleasant visit, {0} keeps collecting compliments everywhere. Slightly warmer spotlighting would easily win full marks."
+]
+],
+"k7": [
+[
+"Porządna robota, jak uczciwy przegląd bez naciągania na koszty. Jedna mała rzecz do poprawy, ale i tak chętnie wrócę.",
+"Honest solid work, like a fair shop checkup without upselling. One tiny spot left to buff, still gladly coming back."
+],
+[
+"Fajna, spokojna ekipa, bez krzyku i pośpiechu przy stole. Odejmuję gwiazdkę wyłącznie za trudne parkowanie przed wejściem.",
+"Nice calm crew with zero yelling or rushing around. Only docking one star because parking out front takes real patience."
+]
+],
+"k8": [
+[
+"Solidne cztery gwiazdki za wysoką kulturę i godny efekt. Nawet drobne niedociągnięcie nie psuje miłego wrażenia całości.",
+"A solid four stars for fine manners and worthy results. One modest slip does not spoil a generally pleasant chapter."
+],
+[
+"Rzetelna placówka warta polecenia znajomym po sąsiedzku. Do ideału epoki brakuje niewiele, dlatego wrócę sprawdzić postęp.",
+"Reliable establishment worth recommending to neighbors. Barely shy of a golden age, so I shall return to observe progress."
+]
+]
+},
+"opinia3": {
+"k1": [
+[
+"Trzy gwiazdki, bo jest całkiem średnio i bez większych emocji. Trochę jak projekt oddany w ostatniej chwili przed północą.",
+"Three stars, fairly average without much spark. Feels a bit like artwork exported two minutes before midnight deadline."
+],
+[
+"Miła obsługa, ale efekt końcowy lekko nierówny. Może po prostu trafiłam na gorszy dzień i następnym razem wyjdzie lepiej.",
+"Friendly crew, yet the final look felt a bit uneven. Maybe just an off afternoon and round two will turn out cleaner."
+]
+],
+"k2": [
+[
+"Poprawnie, ale nic ponad podstawowe minimum z mojej listy. Przy kolejnej wizycie będę dokładnie pilnować każdego ustalenia.",
+"Passable enough, yet nothing past the bare minimum on my list. Next time I will double check every note before leaving."
+],
+[
+"Czysto i uprzejmie, choć detale wyraźnie wymagają większej uwagi. Średnia ocena odpowiada temu, co zobaczyłam przy odbiorze.",
+"Clean and polite, though small details clearly need closer focus. A middle score honestly matches what I saw at pickup."
+]
+],
+"k3": [
+[
+"Środek stawki, bez dramatu, ale i bez wielkiego przyspieszenia. Do przyjęcia na szybki przystanek, gdy brakuje lepszej opcji.",
+"Solid mid pack, no disaster yet no big sprint either. Fine for a quick stop when no stronger track is open nearby."
+],
+[
+"Zwykły wynik bez rekordów, choć kontakt był całkiem sympatyczny. Liczę na lepszą formę zespołu przy następnym podejściu.",
+"Plain finish without any records, though the staff stayed upbeat. Hoping to see stronger form on the next attempt."
+]
+],
+"k4": [
+[
+"Nie było źle, ale spodziewałam się trochę więcej czułości i dokładności. Następnym razem zostawię dokładniejsze wskazówki.",
+"Not terrible at all, yet I expected a bit softer touch and care. Next time I will leave clearer instructions up front."
+],
+[
+"Uprzejmie i czysto, jednak efekt wyszedł dość skromnie jak na ten czas. Może przy kolejnej wizycie wyjdzie bardziej uroczo.",
+"Polite and tidy enough, though the result felt modest for the wait. Perhaps next visit will look a touch sweeter."
+]
+],
+"k5": [
+[
+"Wersja działa, ale wyraźnie brakuje jej dopracowania w paru miejscach. Do poprawy w przyszłości, na razie bez zachwytu.",
+"The build runs fine yet clearly misses polish in a few spots. Worth fixing later, leaving me fairly lukewarm right now."
+],
+[
+"Średni poziom usługi, bez poważnych błędów i bez błysku. Trzy gwiazdki dobrze oddają dzisiejsze wrażenia po odbiorze.",
+"Average service level, no severe bugs and no real sparkle either. Three stars sum up today honestly after pickup."
+]
+],
+"k6": [
+[
+"Poprawne rzemiosło, choć pozbawione iskry i scenicznego uroku. Widziałam już bardziej porywające finały na tej ulicy.",
+"Proper craft yet lacking spark and true stage charm. I have certainly witnessed more captivating finales on this street."
+],
+[
+"Zwykły wtorek bez owacji, choć też bez wielkiej tragedii. Zostawiam umiarkowaną ocenę i czekam na śmielszy repertuar.",
+"An ordinary Tuesday without applause, though no tragedy either. Leaving a modest rating while awaiting bolder work."
+]
+],
+"k7": [
+[
+"Niby wszystko w porządku, ale efekt bez rewelacji jak po szybkim myciu. Za tę cenę oczekiwałem trochę staranniejszej ręki.",
+"Everything works fine enough, yet feels like a quick rinse job. For the price I expected slightly steadier finishing."
+],
+[
+"Spokojni ludzie i brak zamieszania, co akurat bardzo cenię. Niestety samo wykonanie oceniam dziś tylko na mocną trójkę.",
+"Calm folks with zero fuss, which I genuinely appreciate. Sadly the actual finish only earns a fair three stars today."
+]
+],
+"k8": [
+[
+"Przeciętny wynik, jak epoka przejściowa bez wielkich odkryć. Zostawiam neutralną notę i liczę na lepszy rozdział wkrótce.",
+"A middling result, like a quiet era without grand discoveries. Leaving a neutral note and hoping for finer chapters."
+],
+[
+"Poprawna, lecz mało pamiętna wizyta, oby bez zbędnych sporów. Doceniam spokój w lokalu, ale kunszt wymaga jeszcze pracy.",
+"Proper yet forgettable visit, blessedly free of conflict. I value the calm room, though the craft still wants polish."
+]
+]
+},
+"opinia1": {
+"k1": [
+[
+"Niestety całkowita klapa, wygląda to jak przypadkowy szkic po ciemku. Przepraszam, ale tym razem nie mogę nikomu polecić.",
+"Sadly a total flop, looks like a random sketch drawn in the dark. Sorry, I truly cannot recommend this visit to anyone."
+],
+[
+"Mocno nieudana wizyta, nawet moje najgorsze poprawki wyglądają lepiej. Liczę, że zespół wyciągnie wnioski na przyszłość.",
+"Really rough visit, even my worst rushed edits look cleaner. I truly hope the team learns something from today."
+]
+],
+"k2": [
+[
+"Jestem bardzo zawiedziona, żadna z moich jasnych próśb nie została spełniona. Nie planuję wracać, dopóki standard się nie zmieni.",
+"Deeply disappointed, none of my clear written notes were followed. I have no plans to return until standards improve."
+],
+[
+"Jedna gwiazdka to jedyna uczciwa ocena po dzisiejszym odbiorze. Brak staranności i chaos przy ladzie całkowicie mnie zniechęciły.",
+"One star is the only honest score after today. Sloppy care and pure chaos at the counter totally lost my trust."
+]
+],
+"k3": [
+[
+"Totalny falstart i najgorszy wynik w całym naszym sezonie. Długie czekanie, kiepski efekt i niestety wielki zawód na mecie.",
+"Complete false start and the worst split of our entire season. Long wait, rough look, and a huge letdown at the finish."
+],
+[
+"Niestety nie polecam, wyszliśmy stąd z bardzo słabym wynikiem. Zabrakło planu, energii i zwykłej troski o detale.",
+"Sadly cannot recommend, we walked out with a weak finish. Zero game plan, flat effort, and missed basics everywhere."
+]
+],
+"k4": [
+[
+"Przykro mi to pisać, ale dzisiaj zabrakło tu i serca, i staranności. Wyszłam smutna i nieprędko wrócę na kolejną wizytę.",
+"Sad to write this, yet today lacked both warmth and care. I left heartbroken and will not rush back anytime soon."
+],
+[
+"Bardzo przykre rozczarowanie dla mnie i moich wnuków. Nawet nie mieliśmy ochoty robić zdjęcia, bo efekt wyszedł fatalnie.",
+"Such a sad letdown for me and the grandkids today. We did not even take a photo because the finish looked awful."
+]
+],
+"k5": [
+[
+"Poważna awaria jakości, ta usługa wymaga natychmiastowego wycofania. Jedna gwiazdka, bo system całkowicie zawiódł przy odbiorze.",
+"Severe quality failure, this build needs an instant rollback. One star because the whole workflow broke down completely."
+],
+[
+"Nie polecam po ostatnim incydencie, zero kontroli jakości na każdym etapie. Szkoda nerwów i czasu, trzeba szukać innej ekipy.",
+"Cannot recommend after today, zero quality checks at any stage. Save your time and sanity and pick another crew."
+]
+],
+"k6": [
+[
+"Niestety kompletna katastrofa i cisza zamiast braw po opadnięciu kurtyny. Serce pęka, gdy tak marnuje się potencjał gości.",
+"Alas, a complete disaster with stony silence when the curtain fell. Heartbreaking to watch such lovely potential wasted."
+],
+[
+"Wielki dramat w najgorszym tego słowa znaczeniu. Wyszliśmy z poczuciem, że nikt nie przeczytał nawet podstawowych wskazówek.",
+"High drama in the very worst sense today. We walked out certain nobody even glanced at our simple directions."
+]
+],
+"k7": [
+[
+"Powiem krótko, robota kiepsko wykonana jak źle złożone zawieszenie. Szkoda czasu, bo musiałem wszystko poprawiać w domu.",
+"Put plainly, sloppy work like a botched axle job. Total waste of time since I had to clean things up back home."
+],
+[
+"Jestem mocno rozczarowany jakością i brakiem przeprosin przy odbiorze. Nawet w brudnym warsztacie trzyma się wyższy poziom.",
+"Deeply disappointed with the finish and zero apology at pickup. Even a messy garage keeps higher standards than that."
+]
+],
+"k8": [
+[
+"Jedna gwiazdka i najsmutniejszy wpis w moich kronikach od dekady. Nieudolność, chaos i całkowity brak poszanowania tradycji.",
+"One star and the saddest entry in my chronicles in a decade. Clumsy work, pure chaos, and zero respect for craft."
+],
+[
+"Porażka na całej linii, godna najbardziej nieudanej wyprawy w dziejach. Stanowczo odradzam wizytę w tym nieuporządkowanym miejscu.",
+"A defeat across the board worthy of history's worst campaign. Firmly advising against visiting this disorganized house."
+]
+]
+},
+"asystentka": {
+"a1": {
+"start": [
+[
+"Dobra, rękawy podwinięte, kawa wciągnięta, działam szybciej niż suszarka.",
+"Okay, sleeves rolled up, coffee kicked in, moving faster than the dryer."
+],
+[
+"Lecę z tematem, zanim znowu wymyślę pięć nowych żartów o szczotce.",
+"Jumping right in before I invent five more jokes about this brush."
+],
+[
+"Uwaga, startuję z pełną mocą, dziś pobijam własny rekord uśmiechów.",
+"Heads up, starting at full speed, breaking my own smile record today."
+],
+[
+"Już mnie nie ma, to znaczy jestem, tylko już przy samym stole.",
+"Watch me vanish, well not vanish, just teleport straight to the table."
+]
+],
+"gotowe": [
+[
+"Gotowe! {0} błyszczy tak jasno, że prawie założyłam okulary słoneczne.",
+"All done! {0} shines so bright I almost grabbed my sunglasses."
+],
+[
+"Uff, skończone! {0} wygląda jak milion dolarów i ani jednego kłaka mniej.",
+"Whew, finished! {0} looks like a million bucks with zero drama left."
+],
+[
+"Ta dam! {0} melduje gotowość do odbioru i domaga się podwójnych braw.",
+"Ta da! {0} reports ready for pickup and demands extra applause."
+],
+[
+"Zrobione na błysk! {0} pachnie obłędnie, aż sama zazdroszczę tej fryzury.",
+"Sparkling clean! {0} smells amazing, low key jealous of that trim."
+],
+[
+"Melduję sukces! {0} wygląda cudownie i nawet nie chciało mi się kończyć.",
+"Mission complete! {0} looks fantastic and I nearly hated stopping."
+],
+[
+"Gotowe szybciej niż mrugnięcie! {0} czeka na zachwyty przy samej ladzie.",
+"Done in a blink! {0} waits by the counter for well earned compliments."
+]
+],
+"wpadka": [
+[
+"Oj, mała wpadka, chyba piana wygrała dziś pierwszą rundę ze mną.",
+"Oops, tiny slip, pretty sure the soap suds won round one against me."
+],
+[
+"Ups, ręka mi drgnęła, dobrze że mam pod ręką ogromny zapas ręczników.",
+"Whoops, my hand slipped, glad we stocked an ocean of spare towels."
+],
+[
+"Nie patrz przez sekundę, pianka postanowiła zmienić kierunek lotu.",
+"Do not look for one second, the foam decided to go airborne."
+],
+[
+"Ale wstyd, nawet szczotka uciekła mi dziś spod palców prosto na podłogę.",
+"So embarrassing, even the brush leaped straight out of my fingers."
+]
+],
+"nuda": [
+[
+"Gdyby nie bzyczenie świetlówki, przysięgam, że usłyszałabym własne myśli.",
+"If the ceiling lamp stopped humming I swear I could hear my thoughts."
+],
+[
+"Liczyłam już wszystkie kafelki na ścianie i właśnie zaczynam od nowa.",
+"Already counted every wall tile once and starting round two right now."
+],
+[
+"Mam tyle energii, że chyba zaraz wyszczotkuję nasz własny mop.",
+"Got so much energy I might start brushing the hallway mop soon."
+],
+[
+"Hej, może ktoś przyniesie coś do roboty, bo zaczynam gadać do gąbki.",
+"Hey, someone bring us work before I start chatting with the sponge."
+],
+[
+"Ułożyłam ręczniki kolorami, potem rozmiarem, a teraz układam je alfabetem.",
+"Folded towels by color, then by size, now sorting by strict alphabet."
+],
+[
+"Cicho tu jak przed egzaminem, aż korci mnie, żeby puścić głośną muzykę.",
+"Quiet as a library exam here, itching to blast some dance tunes."
+]
+],
+"zmeczona": [
+[
+"Ojej, chyba nawet moje buty marzą już teraz o drzemce na kanapie.",
+"Oh boy, even my sneakers are dreaming about a couch nap right now."
+],
+[
+"Jeszcze chwilka, bo gadam już dwa razy wolniej, a to zły znak.",
+"Need a quick breather, I am talking at half speed and that means danger."
+],
+[
+"Bateria na końcówce, przydałby się kubełek wody i solidna przerwa.",
+"Battery hit red, could really use cold water and a solid chair."
+]
+],
+"tak": [
+[
+"Już lecę, mówisz i masz.",
+"On it, say no more."
+],
+[
+"Robi się błyskawicznie.",
+"Done in a flash."
+],
+[
+"Jasna sprawa, działam.",
+"Got it, moving now."
+],
+[
+"Z przyjemnością, już biorę.",
+"Happily, grabbing it now."
+]
+]
+},
+"a2": {
+"start": [
+[
+"Piętnaście lat doświadczenia uczy jednego, spokojna ręka wygrywa z pośpiechem.",
+"Fifteen years taught me one rule, steady hands always beat rushing."
+],
+[
+"Już podchodzę, dziś wszystko pójdzie gładko jak w dobrym starym zegarku.",
+"Heading over now, everything will tick smoothly like a trusty clock."
+],
+[
+"Zacznijmy po cichu i bez dramatu, widziałam już trudniejsze poranki.",
+"Let us begin quietly with zero drama, I have seen trickier mornings."
+],
+[
+"Biorę narzędzia i ruszam, nie takie fryzury udało się tu uratować.",
+"Grabbing my tools now, I have rescued far wilder styles than this."
+]
+],
+"gotowe": [
+[
+"Spokojnie, wszystko dopięte. {0} prezentuje się teraz z prawdziwą klasą.",
+"All settled nicely. {0} looks downright distinguished right now."
+],
+[
+"Praca skończona bez zbędnych nerwów. {0} czeka elegancko na odbiór.",
+"Finished with zero fuss. {0} waits cleanly and calmly for pickup."
+],
+[
+"Jak zwykle bez pośpiechu i dokładnie. {0} ma dzisiaj świetną formę.",
+"Unhurried and precise as ever. {0} is wearing a lovely shine today."
+],
+[
+"Piętnaście lat wprawy zrobiło swoje. {0} wygląda jak po urlopie.",
+"Fifteen years of habit paid off. {0} looks refreshed from a vacation."
+],
+[
+"Zrobione z sercem i lekkim uśmiechem. {0} pachnie jak świeża bawełna.",
+"Done with care and a quiet grin. {0} smells fresh as crisp linen."
+],
+[
+"Kolejna udana sztuka do kolekcji. {0} błyszczy i wcale nie narzeka.",
+"Another fine job for the books. {0} sparkles with zero complaints."
+]
+],
+"wpadka": [
+[
+"Cóż, nawet po piętnastu latach piana czasem potrafi mnie zaskoczyć.",
+"Well, even after fifteen years soap suds still keep me humble."
+],
+[
+"Drobny poślizg, nic strasznego, doświadczenie podpowiada, gdzie leży ścierka.",
+"A minor slip, nothing serious, experience knows where the mop hides."
+],
+[
+"Widzisz, człowiek uczy się całe życie, nawet gdy zamyka szampon.",
+"See, we keep learning forever, even when closing a shampoo cap."
+],
+[
+"Trudno, czasem gorsza minuta zdarza się nawet najlepszym w tym fachu.",
+"Ah well, even old hands run into one clumsy minute now and then."
+]
+],
+"nuda": [
+[
+"Taka cisza w salonie to rzadkość, aż sprawdzam, czy zegar nie stanął.",
+"Silence this deep is rare, almost checked if the wall clock died."
+],
+[
+"Miałam kiedyś równie spokojny dzień, wtedy zdążyłam przeczytać dwie książki.",
+"Had one day this quiet before and finished reading two thick novels."
+],
+[
+"Można by pomyśleć, że wszyscy klienci zapomnieli drogi do czystości.",
+"You might think the whole neighborhood forgot what clean looks like."
+],
+[
+"Naostrzę nożyczki jeszcze raz, z nudów można tu zrobić muzeum narzędzi.",
+"Guess I will hone these shears again, quiet enough to open a museum."
+],
+[
+"Pamiętam kolejki pod same drzwi, więc cieszę się chwilą, póki trwa.",
+"I remember lines out the door, so I savor this calm spell while it lasts."
+],
+[
+"Kiedy nie ma ruchu, nawet woda w kranie wydaje się lekko ziewać.",
+"When business slows this much, even the faucet looks ready to yawn."
+]
+],
+"zmeczona": [
+[
+"Kręgosłup przypomina mi właśnie, że to nie był krótki tydzień pracy.",
+"My lower back is kindly reminding me this week ran plenty long."
+],
+[
+"Pięć minut z ciepłą herbatą i wrócę do pełni formy bez marudzenia.",
+"Five minutes with warm tea and I will bounce right back calmly."
+],
+[
+"Moje nogi chętnie złożyłyby dziś pisemną prośbę o krótką przerwę.",
+"My feet would gladly file a polite memo asking for one rest."
+]
+],
+"tak": [
+[
+"Oczywiście, już się robi.",
+"Of course, taking care now."
+],
+[
+"Słyszę i działam spokojnie.",
+"Heard you, handling it."
+],
+[
+"Dobrze, zajmę się tym.",
+"Very well, I have got it."
+],
+[
+"Zajmuję się od razu.",
+"Right on it, no worry."
+]
+]
+},
+"a3": {
+"start": [
+[
+"Idę. W stajni robiło się takie rzeczy szybciej niż śniadanie.",
+"Moving. Back in the stables we got chores done before breakfast."
+],
+[
+"Ręce gotowe. Nie takie kłęby futra rozczesywałam zgrzebłem o świcie.",
+"Hands ready. I brushed thicker tangles off draft horses at dawn."
+],
+[
+"Zaczynam. Cisza i pewny chwyt, jak przy młodym koniu rano.",
+"Starting. Quiet breath, steady grip, like calming a young horse."
+],
+[
+"Biorę stół. Trochę jak czyszczenie grzywy przed niedzielnym wyjazdem.",
+"Taking the table. Much like combing a mane before a Sunday ride."
+]
+],
+"gotowe": [
+[
+"Gotowe. {0} stoi spokojnie i błyszczy jak koń przed paradą.",
+"Done. {0} stands calm and gleams like a prize horse on parade."
+],
+[
+"Skończone. {0} ma czyste futro, zero kołtunów, jak po szczotkowaniu.",
+"Finished. {0} looks spotless and tangle free, ready for the paddock."
+],
+[
+"Czysto. {0} wygląda silnie i gładko, jak koń wyścigowy.",
+"Clean. {0} looks sleek and sturdy, ready to impress everyone."
+],
+[
+"Zrobione. {0} nie robi kłopotów, jak spokojny koń na wybiegu.",
+"All set. {0} gives zero trouble, calm as a pony in pasture."
+],
+[
+"Koniec roboty. {0} świeci jaśniej niż dobrze wyczyszczone siodło.",
+"Work done. {0} shines brighter than polished saddle leather."
+],
+[
+"Gotowe na odbiór. {0} czeka cicho, jak koń po długim galopie.",
+"Ready to go. {0} waits quietly like a horse after a gallop."
+]
+],
+"wpadka": [
+[
+"Zdarza się. W stajni też czasem wywracało się wiadro z wodą.",
+"Happens. We tipped full water buckets in the barn plenty too."
+],
+[
+"Mój błąd. Czasem ręka ma za dużo siły, jak przy zgrzeble.",
+"My slip. Too much muscle sometimes, old habit from curry combs."
+],
+[
+"Krzywo wyszło. Poprawię, tak jak krzywo zawiązaną derkę przed zimą.",
+"Came out crooked. Fixing it like a twisted blanket before frost."
+],
+[
+"Rozlałam. Zbieram ścierką i wracam do roboty bez długiego gadania.",
+"Spilled it. Wiping it up and getting back without long talk."
+]
+],
+"nuda": [
+[
+"Cicho tu. Nawet w stajni w południe więcej się dzieje wokół owsa.",
+"Too quiet. Even a barn at noon stays livelier around oat time."
+],
+[
+"Czekam. Wolałabym przerzucić dziesięć kostek siana niż tak stać.",
+"Waiting. Rather toss ten bales of hay than stand around idle."
+],
+[
+"Pusto. Ręce mnie świerzbią, jak przed wiosennym wyjazdem na łąkę.",
+"Empty room. Hands itch to move, like horses before spring pasture."
+],
+[
+"Spokój aż dzwoni. Sprawdzę szczotki, w siodlarni zawsze dbało się o sprzęt.",
+"Dead quiet. Checking brushes, always kept gear clean in the tack room."
+],
+[
+"Zero ruchu. Taki zastój usypia szybciej niż ciepłe siano w boksie.",
+"Zero action. Waiting this long puts you under faster than warm hay."
+],
+[
+"Nuda. Ktoś mógłby wpaść z robotą, zanim stracę formę w ramionach.",
+"Bored. Someone bring a big job before my arms lose muscle."
+]
+],
+"zmeczona": [
+[
+"Ciężki dzień. Czuję ręce jak po czyszczeniu pięciu boksów naraz.",
+"Long day. Arms ache like mucking out five stalls before noon."
+],
+[
+"Odpocznę chwilę. Nawet najlepszy koń potrzebuje wody i cienia.",
+"Short break. Even the strongest horse needs shade and cool water."
+],
+[
+"Padam z nóg. Czas odłożyć szczotki i wyprostować plecy przy ścianie.",
+"Beat today. Time to hang the brushes and lean back a minute."
+]
+],
+"tak": [
+[
+"Robię. Już przy stole.",
+"Doing it. Moving now."
+],
+[
+"Przyjęte. Bez gadania.",
+"Got it. No chatter."
+],
+[
+"Jasne. Zaraz będzie.",
+"Sure. Ready soon."
+],
+[
+"Dobra. Biorę się.",
+"Right. On it now."
+]
+]
+}
+},
+"czysto_zle": {
+"k1": [
+[
+"Na stole i podłodze została cudza sierść, jak nieusunięta warstwa w projekcie.",
+"Extra fur stayed on the table and floor like an unmerged draft layer."
+],
+[
+"Trochę obcej sierści zostało przy blacie, jak mój szkicownik po burzy mózgów.",
+"Stray fur sat around the table and floor, like my desk after a brainstorm."
+]
+],
+"k2": [
+[
+"Do listy uwag dopisuję cudzą sierść zostawioną na stole oraz podłodze.",
+"Adding stray fur left on the table and floor to my printed checklist."
+],
+[
+"Miotła chyba wypadła z grafiku, bo {0} niechętnie omija sierść wokół stołu.",
+"Sweeping clearly slipped the schedule, as {0} dodged fur by the table."
+]
+],
+"k3": [
+[
+"Tylko szczotka została w tyle, bo na stole i podłodze leżała cudza sierść.",
+"Only the brush lagged behind, leaving stray fur on the table and floor."
+],
+[
+"Robiłam mały slalom po cudzej sierści, więc przydałby się szybki sprint z miotłą.",
+"We did a tiny slalom around stray fur, so a quick broom sprint would help."
+]
+],
+"k4": [
+[
+"Kochanie, na podłodze i stole została cudza sierść, aż prosi się o miotełkę.",
+"Dear, some stray fur stayed on the table and floor, asking for a quick sweep."
+],
+[
+"Tylko pod stolikiem zebrało się trochę puchu, jak mąka po lepieniu pierogów.",
+"Just a dusting of stray fluff remained, like flour left after baking pies."
+]
+],
+"k5": [
+[
+"Stara sierść leżała pod stołem i na blacie, jakby nikt nie opróżnił pamięci.",
+"Old fur sat on the table and floor, as if nobody cleared the cache."
+],
+[
+"Zostały artefakty po poprzednim kliencie, więc {0} czeka na porządek przy stole.",
+"Leftover artifacts sat by the table, so {0} votes for a quick cleanup patch."
+]
+],
+"k6": [
+[
+"Szkoda tylko, że scena pod stołem zachowała sierść z poprzedniego spektaklu.",
+"A pity the stage kept stray fur from the previous act under the table."
+],
+[
+"Cudze futerko czekało obok stołu i na ziemi, choć nie miało dziś swojej roli.",
+"Uninvited fur waited on the table and floor, clearly missing its stage cue."
+]
+],
+"k7": [
+[
+"Pod stopami i na blacie została sierść, jak opiłki po poprzedniej robocie.",
+"Stray fur stayed on the table and floor, like shavings after the last job."
+],
+[
+"W moim warsztacie po szychcie od razu leci szczotka, a tu została cudza sierść.",
+"In my shop I sweep right after a job, yet stray hair remained here today."
+]
+],
+"k8": [
+[
+"Na stole i podłodze przetrwały ślady sierści, godne osobnego wykopaliska.",
+"Stray fur survived on the table and floor, worthy of a small excavation."
+],
+[
+"Tylko wokół stołu spoczywało jeszcze futro z minionej epoki do zamiatania.",
+"Only a layer of ancient fur still waited around the table for a broom."
+]
+]
+},
+"czysto_dobrze": {
+"k1": [
+[
+"Na plus idealnie czysty stół i podłoga, jakby ktoś wyczyścił całe tło do zera.",
+"Bonus points for a spotless table and floor, crisp as a fresh blank canvas."
+],
+[
+"Zachwyt budzi brak cudzej sierści, aż {0} lepiej wychodzi na zdjęciach.",
+"Zero stray fur around, making {0} look even cleaner in photos."
+]
+],
+"k2": [
+[
+"Odznaczam wzorowy porządek na stole i podłodze, bez jednego włoska poza planem.",
+"Checking off spotless order on the table and floor, zero hairs out of place."
+],
+[
+"Punkt za idealnie zamiecioną przestrzeń, dokładnie tak, jak lubię według listy.",
+"Full marks for a thoroughly swept room, exactly how my checklist prefers it."
+]
+],
+"k3": [
+[
+"Stół i podłoga lśniły wzorowo, prawdziwie czysty tor bez żadnych przeszkód.",
+"The table and floor gleamed cleanly, a truly clear track with zero hurdles."
+],
+[
+"Zero cudzej sierści wokół, za sam porządek przyznaję medal za tempo sprzątania.",
+"Zero stray fur in sight, earning a gold medal for cleanup speed alone."
+]
+],
+"k4": [
+[
+"Ależ tu czyściutko na stole i podłodze, jak przed niedzielnym obiadem u mnie.",
+"Oh, the table and floor shone so cleanly, just like my kitchen on Sunday."
+],
+[
+"Błysk i porządek, kochanie, aż miło popatrzeć, jak {0} spokojnie tam siedzi.",
+"Neat as a pin, dear, so sweet watching {0} sit on a spotless table."
+]
+],
+"k5": [
+[
+"Czysty stół i podłoga bez żadnych resztek, jak świeżo uruchomione środowisko.",
+"Spotless table and floor with zero leftovers, just like a clean test build."
+],
+[
+"Porządek na piątkę, brak cudzej sierści oznacza zero zbędnych konfliktów w tle.",
+"Top marks for hygiene, no stray fur means zero unwanted conflicts in sight."
+]
+],
+"k6": [
+[
+"Cała podłoga i blat błyszczały jak wielka scena przed otwarciem kurtyny.",
+"The table and floor gleamed like a grand stage right before curtain rise."
+],
+[
+"Ani jednego obcego włoska, prawdziwa premiera czystości zasługująca na brawa.",
+"Not a single stray hair anywhere, a premiere of tidiness worthy of applause."
+]
+],
+"k7": [
+[
+"Szacun za czystą podłogę i stół, jak w dobrze utrzymanym warsztacie z rana.",
+"Respect for the clean table and floor, neat as a well kept shop at dawn."
+],
+[
+"Miło patrzeć na taki błysk, nawet pod stołem {0} ma czysto jak na pokazie.",
+"Nice seeing such a shine, even under the table {0} got showroom polish."
+]
+],
+"k8": [
+[
+"Wokół panowała nienaganna czystość, jak na świeżo odnowionym marmurowym forum.",
+"Spotless order ruled all around, like a freshly restored marble forum."
+],
+[
+"Kroniki odnotują wzorowy ład i brak śladów po poprzednich wędrowcach.",
+"The chronicles shall praise such order, free of traces from prior travelers."
+]
+]
+},
+"czeka_sam": {
+"k1": [
+[
+"Chwila ciszy przy ladzie, to chociaż zdążę dopić tę zimną kawę.",
+"A quiet moment at the counter, maybe I can finish this cold coffee."
+],
+[
+"Pewnie zaraz wróci, oby nikt nie napisał w sprawie poprawki logo.",
+"Probably back in a second, hopefully nobody asks for a bigger logo."
+]
+],
+"k2": [
+[
+"Włączam stoper, bo dwie minuty poza grafikiem to już mała dygresja.",
+"Starting my timer, since two minutes off schedule is already a detour."
+],
+[
+"Sprawdzę jeszcze raz notatki, skoro {0} ma chwilę spokoju przy ladzie.",
+"Let me review my notes again while {0} enjoys a calm minute here."
+]
+],
+"k3": [
+[
+"Jak tak chwilę postoję, to mi mięśnie wystygną przed powrotem do domu.",
+"If I stand still too long my legs will cool down before the jog home."
+],
+[
+"Krótka przerwa techniczna, {0} jeszcze grzecznie trzyma pozycję startową.",
+"Quick pit stop at the counter, and {0} is holding the starting line well."
+]
+],
+"k4": [
+[
+"Widać trzeba złapać chwilkę oddechu, przyda się łyk świeżego powietrza.",
+"Stepped out for some fresh air, good, everyone needs a little breather."
+],
+[
+"Posiedzę cichutko przy ladzie, a później wrócimy na ciepłą herbatę.",
+"I will sit quietly by the counter, then head home for warm tea."
+]
+],
+"k5": [
+[
+"Wygląda na krótką przerwę serwera, pozostaje poczekać w trybie czuwania.",
+"Looks like a brief server pause, staying in standby mode at the counter."
+],
+[
+"Brak odpowiedzi przy ladzie, ale {0} cierpliwie utrzymuje połączenie.",
+"No response at the counter yet, though {0} keeps the connection alive."
+]
+],
+"k6": [
+[
+"Ach, chwilowa pustka na scenie, oto moja okazja na cichy monolog.",
+"Ah, an empty stage at last, my golden chance for a quiet monologue."
+],
+[
+"Kurtyna drży przed kolejnym aktem, więc czekam w świetle lady.",
+"The curtain trembles before act two, so I wait by the lit counter."
+]
+],
+"k7": [
+[
+"Każdy czasem musi wyjść rozprostować plecy, znam to dobrze z warsztatu.",
+"Everyone needs a quick stretch outside, I know that from the shop."
+],
+[
+"Spokojnie postoję przy ladzie, nigdzie mi się dzisiaj nie spieszy.",
+"Happy to wait calmly by the counter, no rush on my clock today."
+]
+],
+"k8": [
+[
+"Wartownik zszedł z posterunku przed bramy, więc cierpliwie pilnujemy lady.",
+"The sentry stepped past the gate, so we calmly guard the counter."
+],
+[
+"Zapadł spokój jak przed przybyciem posłańca, a {0} czuwa przy wejściu.",
+"A quiet pause before the herald arrives, while {0} watches the door."
+]
+]
+}
+}
